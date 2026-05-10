@@ -1,0 +1,591 @@
+openapi: 3.0.3
+info:
+  title: SkyTrade Reconciliation Engine API
+  description: |
+    Multi-ledger reconciliation engine for detecting ghost refunds, amount discrepancies,
+    duplicate transactions, and orphaned records between SkyTrade's internal ledger and
+    PSP (Payment Service Provider) settlement reports.
+  version: 1.0.0
+  contact:
+    name: SkyTrade Engineering
+
+servers:
+  - url: http://localhost:8080
+    description: Local development server
+
+paths:
+  /api/v1/ledger/upload:
+    post:
+      summary: Upload internal ledger
+      description: |
+        Upload SkyTrade's internal transaction ledger as a JSON array.
+        Creates a new reconciliation run and stores the transactions.
+      operationId: uploadLedger
+      tags: [Data Ingestion]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: array
+              items:
+                $ref: '#/components/schemas/Transaction'
+            example:
+              - internal_id: "ORD-00001"
+                type: "payment"
+                amount: "150.00"
+                currency: "SGD"
+                timestamp: "2026-05-01T10:30:00Z"
+                customer_id: "CUST-0042"
+                psp_reference: "REF-PSP-A-00001"
+                status: "settled"
+                psp_name: "PSP-A"
+      responses:
+        '200':
+          description: Ledger uploaded successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                    example: "ledger uploaded successfully"
+                  run_id:
+                    type: integer
+                    example: 1
+                  transactions:
+                    type: integer
+                    example: 100
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '500':
+          $ref: '#/components/responses/InternalError'
+
+  /api/v1/settlement/upload:
+    post:
+      summary: Upload PSP settlement report
+      description: |
+        Upload a settlement report from a specific PSP. The format (CSV, JSON, XML)
+        is determined by the PSP's configured mapping. Send the raw file content as
+        the request body with appropriate Content-Type.
+      operationId: uploadSettlement
+      tags: [Data Ingestion]
+      parameters:
+        - name: psp
+          in: query
+          required: true
+          description: PSP identifier
+          schema:
+            $ref: '#/components/schemas/PSPName'
+      requestBody:
+        required: true
+        description: Raw settlement report content (CSV, JSON, or XML depending on PSP)
+        content:
+          application/json:
+            schema:
+              type: array
+              items:
+                type: object
+          text/csv:
+            schema:
+              type: string
+          application/xml:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: Settlement uploaded successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                    example: "settlement uploaded successfully"
+                  run_id:
+                    type: integer
+                    example: 1
+                  psp:
+                    type: string
+                    example: "PSP-A"
+                  entries:
+                    type: integer
+                    example: 60
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '500':
+          $ref: '#/components/responses/InternalError'
+
+  /api/v1/reconcile:
+    post:
+      summary: Run reconciliation
+      description: |
+        Triggers the reconciliation engine on the latest uploaded data.
+        Matches internal transactions against PSP settlement entries using
+        a 5-pass algorithm (identifier matching, classification, unmatched detection,
+        fuzzy fallback, duplicate detection).
+      operationId: runReconciliation
+      tags: [Reconciliation]
+      responses:
+        '200':
+          description: Reconciliation completed
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                    example: "reconciliation completed"
+                  run_id:
+                    type: integer
+                    example: 1
+                  summary:
+                    $ref: '#/components/schemas/Summary'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '500':
+          $ref: '#/components/responses/InternalError'
+
+  /api/v1/reconcile/{id}/results:
+    get:
+      summary: Get reconciliation results
+      description: |
+        Retrieve detailed reconciliation results for a specific run.
+        Supports filtering by match status and PSP name.
+      operationId: getResults
+      tags: [Reconciliation]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+          description: Reconciliation run ID
+        - name: status
+          in: query
+          required: false
+          description: Filter by match status
+          schema:
+            $ref: '#/components/schemas/MatchStatus'
+        - name: psp
+          in: query
+          required: false
+          description: Filter by PSP name
+          schema:
+            $ref: '#/components/schemas/PSPName'
+      responses:
+        '200':
+          description: Reconciliation results
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  run_id:
+                    type: integer
+                  count:
+                    type: integer
+                  results:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/ReconciliationResult'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '500':
+          $ref: '#/components/responses/InternalError'
+
+  /api/v1/reconcile/{id}/summary:
+    get:
+      summary: Get reconciliation summary
+      description: Retrieve aggregate statistics for a specific reconciliation run.
+      operationId: getSummary
+      tags: [Reconciliation]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+          description: Reconciliation run ID
+      responses:
+        '200':
+          description: Reconciliation summary
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  run_id:
+                    type: integer
+                  summary:
+                    $ref: '#/components/schemas/Summary'
+        '500':
+          $ref: '#/components/responses/InternalError'
+
+  /api/v1/reconcile/{id}/export:
+    get:
+      summary: Export results as CSV
+      description: Download reconciliation results as a CSV file.
+      operationId: exportCSV
+      tags: [Reconciliation]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+          description: Reconciliation run ID
+        - name: format
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [csv]
+            default: csv
+      responses:
+        '200':
+          description: CSV file download
+          content:
+            text/csv:
+              schema:
+                type: string
+          headers:
+            Content-Disposition:
+              schema:
+                type: string
+                example: "attachment; filename=reconciliation_report.csv"
+        '400':
+          $ref: '#/components/responses/BadRequest'
+
+  /api/v1/config:
+    get:
+      summary: Get matching configuration
+      description: Retrieve the current reconciliation matching rules and thresholds.
+      operationId: getConfig
+      tags: [Configuration]
+      responses:
+        '200':
+          description: Current configuration
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/MatchingConfig'
+    put:
+      summary: Update matching configuration
+      description: |
+        Update reconciliation matching rules. Only provided fields are updated.
+        Changes take effect on the next reconciliation run.
+      operationId: updateConfig
+      tags: [Configuration]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/MatchingConfig'
+            example:
+              amount_threshold_absolute: 1.00
+              amount_threshold_percent: 2.0
+              timestamp_tolerance_hours: 72
+              enable_fuzzy_matching: true
+              psp_mappings:
+                PSP-C:
+                  compare_net_amount: true
+      responses:
+        '200':
+          description: Configuration updated
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                    example: "config updated"
+                  config:
+                    $ref: '#/components/schemas/MatchingConfig'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+
+components:
+  schemas:
+    PSPName:
+      type: string
+      enum: [PSP-A, PSP-B, PSP-C]
+      description: Payment Service Provider identifier
+
+    MatchStatus:
+      type: string
+      enum: [matched, discrepancy, missing_internal, missing_psp, duplicate]
+      description: |
+        - matched: Internal record matches PSP report
+        - discrepancy: Records match by ID but amounts/types differ
+        - missing_internal: PSP record with no internal match (ghost refund)
+        - missing_psp: Internal record with no PSP settlement (orphaned)
+        - duplicate: Same transaction appearing multiple times
+
+    Transaction:
+      type: object
+      properties:
+        internal_id:
+          type: string
+          example: "ORD-00001"
+        type:
+          type: string
+          enum: [payment, refund]
+        amount:
+          type: string
+          description: Decimal amount as string
+          example: "150.00"
+        currency:
+          type: string
+          example: "SGD"
+        timestamp:
+          type: string
+          format: date-time
+          example: "2026-05-01T10:30:00Z"
+        customer_id:
+          type: string
+          example: "CUST-0042"
+        psp_reference:
+          type: string
+          description: Reference ID shared with the PSP
+          example: "REF-PSP-A-00001"
+        original_payment_id:
+          type: string
+          description: For refunds, the original payment reference
+        status:
+          type: string
+          example: "settled"
+        psp_name:
+          type: string
+          example: "PSP-A"
+
+    SettlementEntry:
+      type: object
+      properties:
+        psp_name:
+          type: string
+        psp_transaction_id:
+          type: string
+          example: "PSPA_TXN_001000"
+        merchant_reference:
+          type: string
+          example: "REF-PSP-A-00001"
+        type:
+          type: string
+          enum: [payment, refund]
+        gross_amount:
+          type: string
+          example: "150.00"
+        fee:
+          type: string
+          example: "3.75"
+        net_amount:
+          type: string
+          example: "146.25"
+        currency:
+          type: string
+        status:
+          type: string
+        settlement_date:
+          type: string
+          format: date-time
+
+    Difference:
+      type: object
+      properties:
+        field:
+          type: string
+          example: "amount"
+        internal_value:
+          type: string
+          example: "150.00"
+        psp_value:
+          type: string
+          example: "148.50"
+        notes:
+          type: string
+
+    ReconciliationResult:
+      type: object
+      properties:
+        match_status:
+          $ref: '#/components/schemas/MatchStatus'
+        confidence:
+          type: string
+          enum: [high, low]
+          description: "'high' for identifier-based matches, 'low' for fuzzy matches"
+        internal_transaction:
+          $ref: '#/components/schemas/Transaction'
+        psp_entry:
+          $ref: '#/components/schemas/SettlementEntry'
+        differences:
+          type: array
+          items:
+            $ref: '#/components/schemas/Difference'
+        amount_difference:
+          type: string
+          description: Absolute amount difference in settlement currency
+        notes:
+          type: string
+
+    Summary:
+      type: object
+      properties:
+        total_processed:
+          type: integer
+          example: 105
+        matched_count:
+          type: integer
+          example: 94
+        match_percentage:
+          type: number
+          format: float
+          example: 89.5
+        discrepancy_count:
+          type: integer
+          example: 3
+        missing_internal_count:
+          type: integer
+          description: Ghost refunds count
+          example: 4
+        missing_psp_count:
+          type: integer
+          description: Orphaned internal records
+          example: 2
+        duplicate_count:
+          type: integer
+          example: 2
+        financial_discrepancy_by_currency:
+          type: object
+          additionalProperties:
+            type: string
+          example:
+            SGD: "335.49"
+            USD: "150.00"
+            MYR: "245.50"
+        total_discrepancy_usd:
+          type: string
+          description: Total discrepancy normalized to USD
+          example: "487.32"
+        breakdown_by_psp:
+          type: array
+          items:
+            $ref: '#/components/schemas/PSPBreakdown'
+        breakdown_by_type:
+          type: array
+          items:
+            $ref: '#/components/schemas/TypeBreakdown'
+
+    PSPBreakdown:
+      type: object
+      properties:
+        psp_name:
+          type: string
+        total_entries:
+          type: integer
+        matched:
+          type: integer
+        discrepancies:
+          type: integer
+        missing_internal:
+          type: integer
+        missing_psp:
+          type: integer
+        duplicates:
+          type: integer
+
+    TypeBreakdown:
+      type: object
+      properties:
+        type:
+          type: string
+          enum: [payment, refund]
+        total_entries:
+          type: integer
+        matched:
+          type: integer
+        discrepancies:
+          type: integer
+        missing_internal:
+          type: integer
+        missing_psp:
+          type: integer
+        duplicates:
+          type: integer
+
+    MatchingConfig:
+      type: object
+      properties:
+        amount_threshold_absolute:
+          type: number
+          format: float
+          description: Max allowed absolute amount difference (in settlement currency)
+          example: 0.50
+        amount_threshold_percent:
+          type: number
+          format: float
+          description: Max allowed percentage difference
+          example: 1.0
+        timestamp_tolerance_hours:
+          type: integer
+          description: Max hours difference for timestamp matching
+          example: 48
+        normalize_currency:
+          type: string
+          description: Currency used for aggregating discrepancies
+          example: "USD"
+        enable_fuzzy_matching:
+          type: boolean
+          description: Enable fallback matching by amount+currency+timestamp+type
+          example: true
+        psp_mappings:
+          type: object
+          additionalProperties:
+            $ref: '#/components/schemas/PSPMappingConfig'
+
+    PSPMappingConfig:
+      type: object
+      properties:
+        name:
+          type: string
+        format:
+          type: string
+          enum: [csv, json, xml]
+        compare_net_amount:
+          type: boolean
+          description: |
+            When true, compare PSP net amount (after fees) against internal amount.
+            When false (default), compare PSP gross amount.
+            Use for PSPs that deduct fees from refund amounts.
+        field_map:
+          type: object
+          additionalProperties:
+            type: string
+        date_format:
+          type: string
+          description: Go time layout string for parsing PSP dates
+
+  responses:
+    BadRequest:
+      description: Invalid request
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              error:
+                type: string
+    InternalError:
+      description: Internal server error
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              error:
+                type: string

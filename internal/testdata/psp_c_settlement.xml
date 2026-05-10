@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SettlementReport>
+  <Transaction>
+    <TransactionRef>PSPC/003000</TransactionRef>
+    <MerchRef>REF-PSP-C-00001</MerchRef>
+    <Amount>366.42</Amount>
+    <ServiceFee>8.58</ServiceFee>
+    <SettledAmount>357.84</SettledAmount>
+    <TransType>payment</TransType>
+    <TransStatus>processed</TransStatus>
+    <SettleDate>07/05/2026 14:30:00</SettleDate>
+    <Curr>SGD</Curr>
+  </Transaction>
+  <Transaction>
+    <TransactionRef>PSPC/003011</TransactionRef>
+    <MerchRef>REF-PSP-C-00012</MerchRef>
+    <Amount>476.99</Amount>
+    <ServiceFee>8.24</ServiceFee>
+    <SettledAmount>468.75</SettledAmount>
+    <TransType>payment</TransType>
+    <TransStatus>processed</TransStatus>
+    <SettleDate>03/05/2026 20:42:00</SettleDate>
+    <Curr>SGD</Curr>
+  </Transaction>
+  <Transaction>
+    <TransactionRef>PSPC/003015</TransactionRef>
+    <MerchRef>REF-PSP-C-00016</MerchRef>
+    <Amount>60.15</Amount>
+    <ServiceFee>1.21</ServiceFee>
+    <SettledAmount>58.94</SettledAmount>
+    <TransType>payment</TransType>
+    <TransStatus>processed</TransStatus>
+    <SettleDate>03/05/2026 03:48:00</SettleDate>
+    <Curr>SGD</Curr>
+  </Transaction>
+  <Transaction>
+    <TransactionRef>PSPC/003029</TransactionRef>
+    <MerchRef>REF-PSP-C-00030</MerchRef>
+    <Amount>4709720.76</Amount>
+    <ServiceFee>94616.17</ServiceFee>
+    <SettledAmount>4615104.59</SettledAmount>
+    <TransType>payment</TransType>
+    <TransStatus>processed</TransStatus>
+    <SettleDate>06/05/2026 19:40:00</SettleDate>
+    <Curr>IDR</Curr>
+  </Transaction>
+  <Transaction>
+    <TransactionRef>PSPC/003035</TransactionRef>
+    <MerchRef>REF-PSP-C-00036</MerchRef>
+    <Amount>673.65</Amount>
+    <ServiceFee>13.38</ServiceFee>
+    <SettledAmount>660.27</SettledAmount>
+    <TransType>payment</TransType>
+    <TransStatus>processed</TransStatus>
+    <SettleDate>09/05/2026 12:37:00</SettleDate>
+    <Curr>MYR</Curr>
+  </Transaction>
+</SettlementReport>

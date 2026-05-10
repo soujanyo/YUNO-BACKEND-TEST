@@ -1,0 +1,5 @@
+amount_threshold_absolute: 0.50
+amount_threshold_percent: 1.0
+timestamp_tolerance_hours: 48
+normalize_currency: "USD"
+enable_fuzzy_matching: true

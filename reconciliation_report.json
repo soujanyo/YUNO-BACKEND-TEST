@@ -1,0 +1,4228 @@
+{
+  "run_id": 1,
+  "created_at": "2026-05-10T19:33:22.574379Z",
+  "summary": {
+    "total_processed": 106,
+    "matched_count": 95,
+    "match_percentage": 89.62264150943396,
+    "discrepancy_count": 3,
+    "missing_internal_count": 5,
+    "missing_psp_count": 2,
+    "duplicate_count": 1,
+    "financial_discrepancy_by_currency": {
+      "IDR": "1500000",
+      "MYR": "678.16",
+      "SGD": "692.54",
+      "USD": "150"
+    },
+    "total_discrepancy_usd": "919.8818",
+    "breakdown_by_psp": [
+      {
+        "psp_name": "PSP-A",
+        "total_entries": 64,
+        "matched": 58,
+        "discrepancies": 2,
+        "missing_internal": 3,
+        "missing_psp": 0,
+        "duplicates": 1
+      },
+      {
+        "psp_name": "PSP-B",
+        "total_entries": 37,
+        "matched": 32,
+        "discrepancies": 1,
+        "missing_internal": 2,
+        "missing_psp": 2,
+        "duplicates": 0
+      },
+      {
+        "psp_name": "PSP-C",
+        "total_entries": 5,
+        "matched": 5,
+        "discrepancies": 0,
+        "missing_internal": 0,
+        "missing_psp": 0,
+        "duplicates": 0
+      }
+    ],
+    "breakdown_by_type": [
+      {
+        "type": "payment",
+        "total_entries": 70,
+        "matched": 70,
+        "discrepancies": 0,
+        "missing_internal": 0,
+        "missing_psp": 0,
+        "duplicates": 0
+      },
+      {
+        "type": "refund",
+        "total_entries": 36,
+        "matched": 25,
+        "discrepancies": 3,
+        "missing_internal": 5,
+        "missing_psp": 2,
+        "duplicates": 1
+      }
+    ]
+  },
+  "results": [
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00003",
+        "type": "payment",
+        "amount": "47.29",
+        "currency": "SGD",
+        "timestamp": "2026-05-06T08:52:00Z",
+        "customer_id": "CUST-6695",
+        "psp_reference": "REF-PSP-A-00003",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001002",
+        "merchant_reference": "REF-PSP-A-00003",
+        "type": "payment",
+        "gross_amount": "47.29",
+        "fee": "1.06",
+        "net_amount": "46.23",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-07T23:52:00Z",
+        "raw_data": {
+          "amount": "47.29",
+          "currency": "SGD",
+          "fee": "1.06",
+          "merchant_ref": "REF-PSP-A-00003",
+          "net": "46.23",
+          "settled_at": "2026-05-07T23:52:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001002",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00005",
+        "type": "payment",
+        "amount": "506.09",
+        "currency": "MYR",
+        "timestamp": "2026-05-03T18:21:00Z",
+        "customer_id": "CUST-4939",
+        "psp_reference": "REF-PSP-A-00005",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001004",
+        "merchant_reference": "REF-PSP-A-00005",
+        "type": "payment",
+        "gross_amount": "506.09",
+        "fee": "11.28",
+        "net_amount": "494.81",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-04T22:21:00Z",
+        "raw_data": {
+          "amount": "506.09",
+          "currency": "MYR",
+          "fee": "11.28",
+          "merchant_ref": "REF-PSP-A-00005",
+          "net": "494.81",
+          "settled_at": "2026-05-04T22:21:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001004",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00006",
+        "type": "payment",
+        "amount": "208.62",
+        "currency": "USD",
+        "timestamp": "2026-05-06T03:56:00Z",
+        "customer_id": "CUST-4780",
+        "psp_reference": "REF-PSP-A-00006",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001005",
+        "merchant_reference": "REF-PSP-A-00006",
+        "type": "payment",
+        "gross_amount": "208.62",
+        "fee": "3.55",
+        "net_amount": "205.07",
+        "currency": "USD",
+        "status": "settled",
+        "settlement_date": "2026-05-07T12:56:00Z",
+        "raw_data": {
+          "amount": "208.62",
+          "currency": "USD",
+          "fee": "3.55",
+          "merchant_ref": "REF-PSP-A-00006",
+          "net": "205.07",
+          "settled_at": "2026-05-07T12:56:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001005",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00008",
+        "type": "payment",
+        "amount": "1786.15",
+        "currency": "MYR",
+        "timestamp": "2026-05-05T16:04:00Z",
+        "customer_id": "CUST-2775",
+        "psp_reference": "REF-PSP-A-00008",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001007",
+        "merchant_reference": "REF-PSP-A-00008",
+        "type": "payment",
+        "gross_amount": "1786.15",
+        "fee": "41.23",
+        "net_amount": "1744.92",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-07T02:04:00Z",
+        "raw_data": {
+          "amount": "1786.15",
+          "currency": "MYR",
+          "fee": "41.23",
+          "merchant_ref": "REF-PSP-A-00008",
+          "net": "1744.92",
+          "settled_at": "2026-05-07T02:04:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001007",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00011",
+        "type": "payment",
+        "amount": "496.93",
+        "currency": "SGD",
+        "timestamp": "2026-05-07T07:27:00Z",
+        "customer_id": "CUST-9598",
+        "psp_reference": "REF-PSP-A-00011",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001010",
+        "merchant_reference": "REF-PSP-A-00011",
+        "type": "payment",
+        "gross_amount": "496.93",
+        "fee": "11.41",
+        "net_amount": "485.52",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-08T12:27:00Z",
+        "raw_data": {
+          "amount": "496.93",
+          "currency": "SGD",
+          "fee": "11.41",
+          "merchant_ref": "REF-PSP-A-00011",
+          "net": "485.52",
+          "settled_at": "2026-05-08T12:27:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001010",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00013",
+        "type": "payment",
+        "amount": "86.78",
+        "currency": "SGD",
+        "timestamp": "2026-05-03T14:38:00Z",
+        "customer_id": "CUST-5494",
+        "psp_reference": "REF-PSP-A-00013",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001012",
+        "merchant_reference": "REF-PSP-A-00013",
+        "type": "payment",
+        "gross_amount": "86.78",
+        "fee": "1.74",
+        "net_amount": "85.04",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-05T03:38:00Z",
+        "raw_data": {
+          "amount": "86.78",
+          "currency": "SGD",
+          "fee": "1.74",
+          "merchant_ref": "REF-PSP-A-00013",
+          "net": "85.04",
+          "settled_at": "2026-05-05T03:38:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001012",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00014",
+        "type": "payment",
+        "amount": "3227433.87",
+        "currency": "IDR",
+        "timestamp": "2026-05-05T08:31:00Z",
+        "customer_id": "CUST-1466",
+        "psp_reference": "REF-PSP-A-00014",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001013",
+        "merchant_reference": "REF-PSP-A-00014",
+        "type": "payment",
+        "gross_amount": "3227433.87",
+        "fee": "67947.95",
+        "net_amount": "3159485.92",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-07T03:31:00Z",
+        "raw_data": {
+          "amount": "3227433.87",
+          "currency": "IDR",
+          "fee": "67947.95",
+          "merchant_ref": "REF-PSP-A-00014",
+          "net": "3159485.92",
+          "settled_at": "2026-05-07T03:31:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001013",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00017",
+        "type": "payment",
+        "amount": "226.53",
+        "currency": "SGD",
+        "timestamp": "2026-05-02T03:34:00Z",
+        "customer_id": "CUST-4395",
+        "psp_reference": "REF-PSP-A-00017",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001016",
+        "merchant_reference": "REF-PSP-A-00017",
+        "type": "payment",
+        "gross_amount": "226.53",
+        "fee": "5.38",
+        "net_amount": "221.15",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-03T19:34:00Z",
+        "raw_data": {
+          "amount": "226.53",
+          "currency": "SGD",
+          "fee": "5.38",
+          "merchant_ref": "REF-PSP-A-00017",
+          "net": "221.15",
+          "settled_at": "2026-05-03T19:34:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001016",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00018",
+        "type": "payment",
+        "amount": "140.65",
+        "currency": "SGD",
+        "timestamp": "2026-05-04T22:47:00Z",
+        "customer_id": "CUST-3999",
+        "psp_reference": "REF-PSP-A-00018",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001017",
+        "merchant_reference": "REF-PSP-A-00018",
+        "type": "payment",
+        "gross_amount": "140.65",
+        "fee": "2.92",
+        "net_amount": "137.73",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-06T06:47:00Z",
+        "raw_data": {
+          "amount": "140.65",
+          "currency": "SGD",
+          "fee": "2.92",
+          "merchant_ref": "REF-PSP-A-00018",
+          "net": "137.73",
+          "settled_at": "2026-05-06T06:47:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001017",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00019",
+        "type": "payment",
+        "amount": "858089.6",
+        "currency": "IDR",
+        "timestamp": "2026-05-02T01:55:00Z",
+        "customer_id": "CUST-3999",
+        "psp_reference": "REF-PSP-A-00019",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001018",
+        "merchant_reference": "REF-PSP-A-00019",
+        "type": "payment",
+        "gross_amount": "858089.6",
+        "fee": "21504.66",
+        "net_amount": "836584.94",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-03T04:55:00Z",
+        "raw_data": {
+          "amount": "858089.60",
+          "currency": "IDR",
+          "fee": "21504.66",
+          "merchant_ref": "REF-PSP-A-00019",
+          "net": "836584.94",
+          "settled_at": "2026-05-03T04:55:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001018",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00020",
+        "type": "payment",
+        "amount": "469.99",
+        "currency": "SGD",
+        "timestamp": "2026-05-01T18:13:00Z",
+        "customer_id": "CUST-5494",
+        "psp_reference": "REF-PSP-A-00020",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001019",
+        "merchant_reference": "REF-PSP-A-00020",
+        "type": "payment",
+        "gross_amount": "469.99",
+        "fee": "9.17",
+        "net_amount": "460.82",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-03T04:13:00Z",
+        "raw_data": {
+          "amount": "469.99",
+          "currency": "SGD",
+          "fee": "9.17",
+          "merchant_ref": "REF-PSP-A-00020",
+          "net": "460.82",
+          "settled_at": "2026-05-03T04:13:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001019",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00022",
+        "type": "payment",
+        "amount": "221.76",
+        "currency": "SGD",
+        "timestamp": "2026-05-07T23:53:00Z",
+        "customer_id": "CUST-5778",
+        "psp_reference": "REF-PSP-A-00022",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001021",
+        "merchant_reference": "REF-PSP-A-00022",
+        "type": "payment",
+        "gross_amount": "221.76",
+        "fee": "6.08",
+        "net_amount": "215.68",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-09T15:53:00Z",
+        "raw_data": {
+          "amount": "221.76",
+          "currency": "SGD",
+          "fee": "6.08",
+          "merchant_ref": "REF-PSP-A-00022",
+          "net": "215.68",
+          "settled_at": "2026-05-09T15:53:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001021",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00027",
+        "type": "payment",
+        "amount": "454.6",
+        "currency": "SGD",
+        "timestamp": "2026-05-05T02:20:00Z",
+        "customer_id": "CUST-0357",
+        "psp_reference": "REF-PSP-A-00027",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001026",
+        "merchant_reference": "REF-PSP-A-00027",
+        "type": "payment",
+        "gross_amount": "454.6",
+        "fee": "9.02",
+        "net_amount": "445.58",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-06T03:20:00Z",
+        "raw_data": {
+          "amount": "454.60",
+          "currency": "SGD",
+          "fee": "9.02",
+          "merchant_ref": "REF-PSP-A-00027",
+          "net": "445.58",
+          "settled_at": "2026-05-06T03:20:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001026",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00028",
+        "type": "payment",
+        "amount": "129.44",
+        "currency": "SGD",
+        "timestamp": "2026-05-03T01:07:00Z",
+        "customer_id": "CUST-4780",
+        "psp_reference": "REF-PSP-A-00028",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001027",
+        "merchant_reference": "REF-PSP-A-00028",
+        "type": "payment",
+        "gross_amount": "129.44",
+        "fee": "2.98",
+        "net_amount": "126.46",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-04T18:07:00Z",
+        "raw_data": {
+          "amount": "129.44",
+          "currency": "SGD",
+          "fee": "2.98",
+          "merchant_ref": "REF-PSP-A-00028",
+          "net": "126.46",
+          "settled_at": "2026-05-04T18:07:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001027",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00031",
+        "type": "payment",
+        "amount": "947.18",
+        "currency": "MYR",
+        "timestamp": "2026-05-01T17:21:00Z",
+        "customer_id": "CUST-2775",
+        "psp_reference": "REF-PSP-A-00031",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001030",
+        "merchant_reference": "REF-PSP-A-00031",
+        "type": "payment",
+        "gross_amount": "947.18",
+        "fee": "20.16",
+        "net_amount": "927.02",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-03T07:21:00Z",
+        "raw_data": {
+          "amount": "947.18",
+          "currency": "MYR",
+          "fee": "20.16",
+          "merchant_ref": "REF-PSP-A-00031",
+          "net": "927.02",
+          "settled_at": "2026-05-03T07:21:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001030",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00032",
+        "type": "payment",
+        "amount": "3517776.75",
+        "currency": "IDR",
+        "timestamp": "2026-05-03T00:54:00Z",
+        "customer_id": "CUST-3744",
+        "psp_reference": "REF-PSP-A-00032",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001031",
+        "merchant_reference": "REF-PSP-A-00032",
+        "type": "payment",
+        "gross_amount": "3517776.75",
+        "fee": "63676.14",
+        "net_amount": "3454100.61",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-04T13:54:00Z",
+        "raw_data": {
+          "amount": "3517776.75",
+          "currency": "IDR",
+          "fee": "63676.14",
+          "merchant_ref": "REF-PSP-A-00032",
+          "net": "3454100.61",
+          "settled_at": "2026-05-04T13:54:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001031",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00033",
+        "type": "payment",
+        "amount": "4862214.17",
+        "currency": "IDR",
+        "timestamp": "2026-05-03T17:35:00Z",
+        "customer_id": "CUST-3317",
+        "psp_reference": "REF-PSP-A-00033",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001032",
+        "merchant_reference": "REF-PSP-A-00033",
+        "type": "payment",
+        "gross_amount": "4862214.17",
+        "fee": "91734.79",
+        "net_amount": "4770479.38",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-04T21:35:00Z",
+        "raw_data": {
+          "amount": "4862214.17",
+          "currency": "IDR",
+          "fee": "91734.79",
+          "merchant_ref": "REF-PSP-A-00033",
+          "net": "4770479.38",
+          "settled_at": "2026-05-04T21:35:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001032",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00034",
+        "type": "payment",
+        "amount": "131.49",
+        "currency": "SGD",
+        "timestamp": "2026-05-02T01:00:00Z",
+        "customer_id": "CUST-5494",
+        "psp_reference": "REF-PSP-A-00034",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001033",
+        "merchant_reference": "REF-PSP-A-00034",
+        "type": "payment",
+        "gross_amount": "131.49",
+        "fee": "3.81",
+        "net_amount": "127.68",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-03T10:00:00Z",
+        "raw_data": {
+          "amount": "131.49",
+          "currency": "SGD",
+          "fee": "3.81",
+          "merchant_ref": "REF-PSP-A-00034",
+          "net": "127.68",
+          "settled_at": "2026-05-03T10:00:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001033",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00035",
+        "type": "payment",
+        "amount": "49.24",
+        "currency": "SGD",
+        "timestamp": "2026-05-01T03:03:00Z",
+        "customer_id": "CUST-2421",
+        "psp_reference": "REF-PSP-A-00035",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001034",
+        "merchant_reference": "REF-PSP-A-00035",
+        "type": "payment",
+        "gross_amount": "49.24",
+        "fee": "1",
+        "net_amount": "48.24",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-02T21:03:00Z",
+        "raw_data": {
+          "amount": "49.24",
+          "currency": "SGD",
+          "fee": "1.00",
+          "merchant_ref": "REF-PSP-A-00035",
+          "net": "48.24",
+          "settled_at": "2026-05-02T21:03:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001034",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00037",
+        "type": "payment",
+        "amount": "4872064.39",
+        "currency": "IDR",
+        "timestamp": "2026-05-05T15:28:00Z",
+        "customer_id": "CUST-5992",
+        "psp_reference": "REF-PSP-A-00037",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001036",
+        "merchant_reference": "REF-PSP-A-00037",
+        "type": "payment",
+        "gross_amount": "4872064.39",
+        "fee": "100748.53",
+        "net_amount": "4771315.86",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-07T14:28:00Z",
+        "raw_data": {
+          "amount": "4872064.39",
+          "currency": "IDR",
+          "fee": "100748.53",
+          "merchant_ref": "REF-PSP-A-00037",
+          "net": "4771315.86",
+          "settled_at": "2026-05-07T14:28:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001036",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00039",
+        "type": "payment",
+        "amount": "326.48",
+        "currency": "SGD",
+        "timestamp": "2026-05-07T04:12:00Z",
+        "customer_id": "CUST-5877",
+        "psp_reference": "REF-PSP-A-00039",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001038",
+        "merchant_reference": "REF-PSP-A-00039",
+        "type": "payment",
+        "gross_amount": "326.48",
+        "fee": "8.51",
+        "net_amount": "317.97",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-09T02:12:00Z",
+        "raw_data": {
+          "amount": "326.48",
+          "currency": "SGD",
+          "fee": "8.51",
+          "merchant_ref": "REF-PSP-A-00039",
+          "net": "317.97",
+          "settled_at": "2026-05-09T02:12:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001038",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00041",
+        "type": "payment",
+        "amount": "296.28",
+        "currency": "SGD",
+        "timestamp": "2026-05-04T12:40:00Z",
+        "customer_id": "CUST-8711",
+        "psp_reference": "REF-PSP-A-00041",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001040",
+        "merchant_reference": "REF-PSP-A-00041",
+        "type": "payment",
+        "gross_amount": "296.28",
+        "fee": "8.59",
+        "net_amount": "287.69",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-05T12:40:00Z",
+        "raw_data": {
+          "amount": "296.28",
+          "currency": "SGD",
+          "fee": "8.59",
+          "merchant_ref": "REF-PSP-A-00041",
+          "net": "287.69",
+          "settled_at": "2026-05-05T12:40:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001040",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00042",
+        "type": "payment",
+        "amount": "1984.73",
+        "currency": "MYR",
+        "timestamp": "2026-05-01T23:11:00Z",
+        "customer_id": "CUST-8831",
+        "psp_reference": "REF-PSP-A-00042",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001041",
+        "merchant_reference": "REF-PSP-A-00042",
+        "type": "payment",
+        "gross_amount": "1984.73",
+        "fee": "47.32",
+        "net_amount": "1937.41",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-03T09:11:00Z",
+        "raw_data": {
+          "amount": "1984.73",
+          "currency": "MYR",
+          "fee": "47.32",
+          "merchant_ref": "REF-PSP-A-00042",
+          "net": "1937.41",
+          "settled_at": "2026-05-03T09:11:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001041",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00043",
+        "type": "payment",
+        "amount": "4818556.96",
+        "currency": "IDR",
+        "timestamp": "2026-05-05T14:31:00Z",
+        "customer_id": "CUST-1410",
+        "psp_reference": "REF-PSP-A-00043",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001042",
+        "merchant_reference": "REF-PSP-A-00043",
+        "type": "payment",
+        "gross_amount": "4818556.96",
+        "fee": "85370.58",
+        "net_amount": "4733186.38",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-06T17:31:00Z",
+        "raw_data": {
+          "amount": "4818556.96",
+          "currency": "IDR",
+          "fee": "85370.58",
+          "merchant_ref": "REF-PSP-A-00043",
+          "net": "4733186.38",
+          "settled_at": "2026-05-06T17:31:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001042",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00046",
+        "type": "payment",
+        "amount": "467397.88",
+        "currency": "IDR",
+        "timestamp": "2026-05-06T22:27:00Z",
+        "customer_id": "CUST-2421",
+        "psp_reference": "REF-PSP-A-00046",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001045",
+        "merchant_reference": "REF-PSP-A-00046",
+        "type": "payment",
+        "gross_amount": "467397.88",
+        "fee": "10305.34",
+        "net_amount": "457092.54",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-08T14:27:00Z",
+        "raw_data": {
+          "amount": "467397.88",
+          "currency": "IDR",
+          "fee": "10305.34",
+          "merchant_ref": "REF-PSP-A-00046",
+          "net": "457092.54",
+          "settled_at": "2026-05-08T14:27:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001045",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00048",
+        "type": "payment",
+        "amount": "234.73",
+        "currency": "USD",
+        "timestamp": "2026-05-06T19:44:00Z",
+        "customer_id": "CUST-2867",
+        "psp_reference": "REF-PSP-A-00048",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001047",
+        "merchant_reference": "REF-PSP-A-00048",
+        "type": "payment",
+        "gross_amount": "234.73",
+        "fee": "3.88",
+        "net_amount": "230.85",
+        "currency": "USD",
+        "status": "settled",
+        "settlement_date": "2026-05-08T11:44:00Z",
+        "raw_data": {
+          "amount": "234.73",
+          "currency": "USD",
+          "fee": "3.88",
+          "merchant_ref": "REF-PSP-A-00048",
+          "net": "230.85",
+          "settled_at": "2026-05-08T11:44:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001047",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00049",
+        "type": "payment",
+        "amount": "355.25",
+        "currency": "SGD",
+        "timestamp": "2026-05-01T11:15:00Z",
+        "customer_id": "CUST-5877",
+        "psp_reference": "REF-PSP-A-00049",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001048",
+        "merchant_reference": "REF-PSP-A-00049",
+        "type": "payment",
+        "gross_amount": "355.25",
+        "fee": "9.15",
+        "net_amount": "346.1",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-03T07:15:00Z",
+        "raw_data": {
+          "amount": "355.25",
+          "currency": "SGD",
+          "fee": "9.15",
+          "merchant_ref": "REF-PSP-A-00049",
+          "net": "346.10",
+          "settled_at": "2026-05-03T07:15:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001048",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00050",
+        "type": "payment",
+        "amount": "1477.65",
+        "currency": "MYR",
+        "timestamp": "2026-05-03T23:08:00Z",
+        "customer_id": "CUST-7047",
+        "psp_reference": "REF-PSP-A-00050",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001049",
+        "merchant_reference": "REF-PSP-A-00050",
+        "type": "payment",
+        "gross_amount": "1477.65",
+        "fee": "44.12",
+        "net_amount": "1433.53",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-05T20:08:00Z",
+        "raw_data": {
+          "amount": "1477.65",
+          "currency": "MYR",
+          "fee": "44.12",
+          "merchant_ref": "REF-PSP-A-00050",
+          "net": "1433.53",
+          "settled_at": "2026-05-05T20:08:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001049",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00051",
+        "type": "payment",
+        "amount": "445.51",
+        "currency": "SGD",
+        "timestamp": "2026-05-06T05:55:00Z",
+        "customer_id": "CUST-9920",
+        "psp_reference": "REF-PSP-A-00051",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001050",
+        "merchant_reference": "REF-PSP-A-00051",
+        "type": "payment",
+        "gross_amount": "445.51",
+        "fee": "10.19",
+        "net_amount": "435.32",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-07T18:55:00Z",
+        "raw_data": {
+          "amount": "445.51",
+          "currency": "SGD",
+          "fee": "10.19",
+          "merchant_ref": "REF-PSP-A-00051",
+          "net": "435.32",
+          "settled_at": "2026-05-07T18:55:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001050",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00052",
+        "type": "payment",
+        "amount": "1588.4",
+        "currency": "MYR",
+        "timestamp": "2026-05-07T11:19:00Z",
+        "customer_id": "CUST-0357",
+        "psp_reference": "REF-PSP-A-00052",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001051",
+        "merchant_reference": "REF-PSP-A-00052",
+        "type": "payment",
+        "gross_amount": "1588.4",
+        "fee": "30.34",
+        "net_amount": "1558.06",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-08T13:19:00Z",
+        "raw_data": {
+          "amount": "1588.40",
+          "currency": "MYR",
+          "fee": "30.34",
+          "merchant_ref": "REF-PSP-A-00052",
+          "net": "1558.06",
+          "settled_at": "2026-05-08T13:19:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001051",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00053",
+        "type": "payment",
+        "amount": "374.31",
+        "currency": "SGD",
+        "timestamp": "2026-05-06T06:08:00Z",
+        "customer_id": "CUST-3744",
+        "psp_reference": "REF-PSP-A-00053",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001052",
+        "merchant_reference": "REF-PSP-A-00053",
+        "type": "payment",
+        "gross_amount": "374.31",
+        "fee": "8.22",
+        "net_amount": "366.09",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-07T16:08:00Z",
+        "raw_data": {
+          "amount": "374.31",
+          "currency": "SGD",
+          "fee": "8.22",
+          "merchant_ref": "REF-PSP-A-00053",
+          "net": "366.09",
+          "settled_at": "2026-05-07T16:08:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001052",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00054",
+        "type": "payment",
+        "amount": "940368.27",
+        "currency": "IDR",
+        "timestamp": "2026-05-05T17:40:00Z",
+        "customer_id": "CUST-3999",
+        "psp_reference": "REF-PSP-A-00054",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001053",
+        "merchant_reference": "REF-PSP-A-00054",
+        "type": "payment",
+        "gross_amount": "940368.27",
+        "fee": "27534.79",
+        "net_amount": "912833.48",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-07T07:40:00Z",
+        "raw_data": {
+          "amount": "940368.27",
+          "currency": "IDR",
+          "fee": "27534.79",
+          "merchant_ref": "REF-PSP-A-00054",
+          "net": "912833.48",
+          "settled_at": "2026-05-07T07:40:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001053",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00055",
+        "type": "payment",
+        "amount": "473.73",
+        "currency": "SGD",
+        "timestamp": "2026-05-02T04:18:00Z",
+        "customer_id": "CUST-6995",
+        "psp_reference": "REF-PSP-A-00055",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001054",
+        "merchant_reference": "REF-PSP-A-00055",
+        "type": "payment",
+        "gross_amount": "473.73",
+        "fee": "11.94",
+        "net_amount": "461.79",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-03T20:18:00Z",
+        "raw_data": {
+          "amount": "473.73",
+          "currency": "SGD",
+          "fee": "11.94",
+          "merchant_ref": "REF-PSP-A-00055",
+          "net": "461.79",
+          "settled_at": "2026-05-03T20:18:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001054",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00056",
+        "type": "payment",
+        "amount": "112.59",
+        "currency": "SGD",
+        "timestamp": "2026-05-01T05:34:00Z",
+        "customer_id": "CUST-3999",
+        "psp_reference": "REF-PSP-A-00056",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001055",
+        "merchant_reference": "REF-PSP-A-00056",
+        "type": "payment",
+        "gross_amount": "112.59",
+        "fee": "1.84",
+        "net_amount": "110.75",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-02T15:34:00Z",
+        "raw_data": {
+          "amount": "112.59",
+          "currency": "SGD",
+          "fee": "1.84",
+          "merchant_ref": "REF-PSP-A-00056",
+          "net": "110.75",
+          "settled_at": "2026-05-02T15:34:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001055",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00057",
+        "type": "payment",
+        "amount": "184.15",
+        "currency": "SGD",
+        "timestamp": "2026-05-05T05:20:00Z",
+        "customer_id": "CUST-5992",
+        "psp_reference": "REF-PSP-A-00057",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001056",
+        "merchant_reference": "REF-PSP-A-00057",
+        "type": "payment",
+        "gross_amount": "184.15",
+        "fee": "2.92",
+        "net_amount": "181.23",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-06T18:20:00Z",
+        "raw_data": {
+          "amount": "184.15",
+          "currency": "SGD",
+          "fee": "2.92",
+          "merchant_ref": "REF-PSP-A-00057",
+          "net": "181.23",
+          "settled_at": "2026-05-06T18:20:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001056",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00058",
+        "type": "payment",
+        "amount": "192.86",
+        "currency": "USD",
+        "timestamp": "2026-05-01T01:30:00Z",
+        "customer_id": "CUST-3744",
+        "psp_reference": "REF-PSP-A-00058",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001057",
+        "merchant_reference": "REF-PSP-A-00058",
+        "type": "payment",
+        "gross_amount": "192.86",
+        "fee": "4.28",
+        "net_amount": "188.58",
+        "currency": "USD",
+        "status": "settled",
+        "settlement_date": "2026-05-02T11:30:00Z",
+        "raw_data": {
+          "amount": "192.86",
+          "currency": "USD",
+          "fee": "4.28",
+          "merchant_ref": "REF-PSP-A-00058",
+          "net": "188.58",
+          "settled_at": "2026-05-02T11:30:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001057",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00059",
+        "type": "payment",
+        "amount": "381.04",
+        "currency": "SGD",
+        "timestamp": "2026-05-03T11:19:00Z",
+        "customer_id": "CUST-9162",
+        "psp_reference": "REF-PSP-A-00059",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001058",
+        "merchant_reference": "REF-PSP-A-00059",
+        "type": "payment",
+        "gross_amount": "381.04",
+        "fee": "10.75",
+        "net_amount": "370.29",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-05T06:19:00Z",
+        "raw_data": {
+          "amount": "381.04",
+          "currency": "SGD",
+          "fee": "10.75",
+          "merchant_ref": "REF-PSP-A-00059",
+          "net": "370.29",
+          "settled_at": "2026-05-05T06:19:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001058",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00063",
+        "type": "payment",
+        "amount": "133.41",
+        "currency": "SGD",
+        "timestamp": "2026-05-05T18:29:00Z",
+        "customer_id": "CUST-2049",
+        "psp_reference": "REF-PSP-A-00063",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001062",
+        "merchant_reference": "REF-PSP-A-00063",
+        "type": "payment",
+        "gross_amount": "133.41",
+        "fee": "2.49",
+        "net_amount": "130.92",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-07T11:29:00Z",
+        "raw_data": {
+          "amount": "133.41",
+          "currency": "SGD",
+          "fee": "2.49",
+          "merchant_ref": "REF-PSP-A-00063",
+          "net": "130.92",
+          "settled_at": "2026-05-07T11:29:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001062",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00064",
+        "type": "payment",
+        "amount": "491.95",
+        "currency": "SGD",
+        "timestamp": "2026-05-07T07:06:00Z",
+        "customer_id": "CUST-8834",
+        "psp_reference": "REF-PSP-A-00064",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001063",
+        "merchant_reference": "REF-PSP-A-00064",
+        "type": "payment",
+        "gross_amount": "491.95",
+        "fee": "13.92",
+        "net_amount": "478.03",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-08T13:06:00Z",
+        "raw_data": {
+          "amount": "491.95",
+          "currency": "SGD",
+          "fee": "13.92",
+          "merchant_ref": "REF-PSP-A-00064",
+          "net": "478.03",
+          "settled_at": "2026-05-08T13:06:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001063",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00065",
+        "type": "payment",
+        "amount": "1976.79",
+        "currency": "MYR",
+        "timestamp": "2026-05-01T01:32:00Z",
+        "customer_id": "CUST-6995",
+        "psp_reference": "REF-PSP-A-00065",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001064",
+        "merchant_reference": "REF-PSP-A-00065",
+        "type": "payment",
+        "gross_amount": "1976.79",
+        "fee": "39.85",
+        "net_amount": "1936.94",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-02T12:32:00Z",
+        "raw_data": {
+          "amount": "1976.79",
+          "currency": "MYR",
+          "fee": "39.85",
+          "merchant_ref": "REF-PSP-A-00065",
+          "net": "1936.94",
+          "settled_at": "2026-05-02T12:32:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001064",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00068",
+        "type": "payment",
+        "amount": "339.79",
+        "currency": "SGD",
+        "timestamp": "2026-05-05T10:27:00Z",
+        "customer_id": "CUST-2421",
+        "psp_reference": "REF-PSP-A-00068",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001067",
+        "merchant_reference": "REF-PSP-A-00068",
+        "type": "payment",
+        "gross_amount": "339.79",
+        "fee": "7.8",
+        "net_amount": "331.99",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-07T07:27:00Z",
+        "raw_data": {
+          "amount": "339.79",
+          "currency": "SGD",
+          "fee": "7.80",
+          "merchant_ref": "REF-PSP-A-00068",
+          "net": "331.99",
+          "settled_at": "2026-05-07T07:27:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001067",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00070",
+        "type": "payment",
+        "amount": "74.36",
+        "currency": "USD",
+        "timestamp": "2026-05-05T01:24:00Z",
+        "customer_id": "CUST-0055",
+        "psp_reference": "REF-PSP-A-00070",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001069",
+        "merchant_reference": "REF-PSP-A-00070",
+        "type": "payment",
+        "gross_amount": "74.36",
+        "fee": "1.34",
+        "net_amount": "73.02",
+        "currency": "USD",
+        "status": "settled",
+        "settlement_date": "2026-05-06T01:24:00Z",
+        "raw_data": {
+          "amount": "74.36",
+          "currency": "USD",
+          "fee": "1.34",
+          "merchant_ref": "REF-PSP-A-00070",
+          "net": "73.02",
+          "settled_at": "2026-05-06T01:24:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001069",
+          "type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00071",
+        "type": "refund",
+        "amount": "148.58",
+        "currency": "SGD",
+        "timestamp": "2026-05-09T03:53:00Z",
+        "customer_id": "CUST-6695",
+        "psp_reference": "REF-PSP-A-00071",
+        "original_payment_id": "REF-PSP-A-00022",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001070",
+        "merchant_reference": "REF-PSP-A-00071",
+        "type": "refund",
+        "gross_amount": "148.58",
+        "fee": "2.39",
+        "net_amount": "146.19",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-10T04:53:00Z",
+        "raw_data": {
+          "amount": "148.58",
+          "currency": "SGD",
+          "fee": "2.39",
+          "merchant_ref": "REF-PSP-A-00071",
+          "net": "146.19",
+          "settled_at": "2026-05-10T04:53:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001070",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00072",
+        "type": "refund",
+        "amount": "117.53",
+        "currency": "SGD",
+        "timestamp": "2026-05-07T13:12:00Z",
+        "customer_id": "CUST-9920",
+        "psp_reference": "REF-PSP-A-00072",
+        "original_payment_id": "REF-PSP-A-00039",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001071",
+        "merchant_reference": "REF-PSP-A-00072",
+        "type": "refund",
+        "gross_amount": "117.53",
+        "fee": "2.17",
+        "net_amount": "115.36",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-09T08:12:00Z",
+        "raw_data": {
+          "amount": "117.53",
+          "currency": "SGD",
+          "fee": "2.17",
+          "merchant_ref": "REF-PSP-A-00072",
+          "net": "115.36",
+          "settled_at": "2026-05-09T08:12:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001071",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "discrepancy",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00073",
+        "type": "refund",
+        "amount": "1976.79",
+        "currency": "MYR",
+        "timestamp": "2026-05-01T06:32:00Z",
+        "customer_id": "CUST-3644",
+        "psp_reference": "REF-PSP-A-00073",
+        "original_payment_id": "REF-PSP-A-00065",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001072",
+        "merchant_reference": "REF-PSP-A-00073",
+        "type": "refund",
+        "gross_amount": "1951.29",
+        "fee": "36.84",
+        "net_amount": "1914.45",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-02T09:32:00Z",
+        "raw_data": {
+          "amount": "1951.29",
+          "currency": "MYR",
+          "fee": "36.84",
+          "merchant_ref": "REF-PSP-A-00073",
+          "net": "1914.45",
+          "settled_at": "2026-05-02T09:32:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001072",
+          "type": "refund"
+        }
+      },
+      "differences": [
+        {
+          "field": "amount",
+          "internal_value": "1976.79",
+          "psp_value": "1951.29",
+          "notes": "difference: 25.5 (1.29%)"
+        }
+      ],
+      "amount_difference": "25.5",
+      "recommended_action": "Compare fee structure with PSP; reconcile manually if within acceptable variance"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00075",
+        "type": "refund",
+        "amount": "32.65",
+        "currency": "SGD",
+        "timestamp": "2026-05-02T03:34:00Z",
+        "customer_id": "CUST-3644",
+        "psp_reference": "REF-PSP-A-00075",
+        "original_payment_id": "REF-PSP-A-00056",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001074",
+        "merchant_reference": "REF-PSP-A-00075",
+        "type": "refund",
+        "gross_amount": "32.65",
+        "fee": "0.61",
+        "net_amount": "32.04",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-03T10:34:00Z",
+        "raw_data": {
+          "amount": "32.65",
+          "currency": "SGD",
+          "fee": "0.61",
+          "merchant_ref": "REF-PSP-A-00075",
+          "net": "32.04",
+          "settled_at": "2026-05-03T10:34:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001074",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00076",
+        "type": "refund",
+        "amount": "131.49",
+        "currency": "SGD",
+        "timestamp": "2026-05-02T16:00:00Z",
+        "customer_id": "CUST-4780",
+        "psp_reference": "REF-PSP-A-00076",
+        "original_payment_id": "REF-PSP-A-00034",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001075",
+        "merchant_reference": "REF-PSP-A-00076",
+        "type": "refund",
+        "gross_amount": "131.49",
+        "fee": "3.32",
+        "net_amount": "128.17",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-04T13:00:00Z",
+        "raw_data": {
+          "amount": "131.49",
+          "currency": "SGD",
+          "fee": "3.32",
+          "merchant_ref": "REF-PSP-A-00076",
+          "net": "128.17",
+          "settled_at": "2026-05-04T13:00:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001075",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00078",
+        "type": "refund",
+        "amount": "74.95",
+        "currency": "SGD",
+        "timestamp": "2026-05-02T08:00:00Z",
+        "customer_id": "CUST-8831",
+        "psp_reference": "REF-PSP-A-00078",
+        "original_payment_id": "REF-PSP-A-00034",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001077",
+        "merchant_reference": "REF-PSP-A-00078",
+        "type": "refund",
+        "gross_amount": "74.95",
+        "fee": "1.33",
+        "net_amount": "73.62",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-04T00:00:00Z",
+        "raw_data": {
+          "amount": "74.95",
+          "currency": "SGD",
+          "fee": "1.33",
+          "merchant_ref": "REF-PSP-A-00078",
+          "net": "73.62",
+          "settled_at": "2026-05-04T00:00:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001077",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "discrepancy",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00081",
+        "type": "refund",
+        "amount": "1285.56",
+        "currency": "MYR",
+        "timestamp": "2026-05-05T00:08:00Z",
+        "customer_id": "CUST-7047",
+        "psp_reference": "REF-PSP-A-00081",
+        "original_payment_id": "REF-PSP-A-00050",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001080",
+        "merchant_reference": "REF-PSP-A-00081",
+        "type": "refund",
+        "gross_amount": "1260.06",
+        "fee": "26.93",
+        "net_amount": "1233.13",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-06T22:08:00Z",
+        "raw_data": {
+          "amount": "1260.06",
+          "currency": "MYR",
+          "fee": "26.93",
+          "merchant_ref": "REF-PSP-A-00081",
+          "net": "1233.13",
+          "settled_at": "2026-05-06T22:08:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001080",
+          "type": "refund"
+        }
+      },
+      "differences": [
+        {
+          "field": "amount",
+          "internal_value": "1285.56",
+          "psp_value": "1260.06",
+          "notes": "difference: 25.5 (1.98%)"
+        }
+      ],
+      "amount_difference": "25.5",
+      "recommended_action": "Compare fee structure with PSP; reconcile manually if within acceptable variance"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00082",
+        "type": "refund",
+        "amount": "326.48",
+        "currency": "SGD",
+        "timestamp": "2026-05-08T13:12:00Z",
+        "customer_id": "CUST-0055",
+        "psp_reference": "REF-PSP-A-00082",
+        "original_payment_id": "REF-PSP-A-00039",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001081",
+        "merchant_reference": "REF-PSP-A-00082",
+        "type": "refund",
+        "gross_amount": "326.48",
+        "fee": "7.31",
+        "net_amount": "319.17",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-09T15:12:00Z",
+        "raw_data": {
+          "amount": "326.48",
+          "currency": "SGD",
+          "fee": "7.31",
+          "merchant_ref": "REF-PSP-A-00082",
+          "net": "319.17",
+          "settled_at": "2026-05-09T15:12:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001081",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00083",
+        "type": "refund",
+        "amount": "14.04",
+        "currency": "SGD",
+        "timestamp": "2026-05-02T22:34:00Z",
+        "customer_id": "CUST-2867",
+        "psp_reference": "REF-PSP-A-00083",
+        "original_payment_id": "REF-PSP-A-00075",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001082",
+        "merchant_reference": "REF-PSP-A-00083",
+        "type": "refund",
+        "gross_amount": "14.04",
+        "fee": "0.23",
+        "net_amount": "13.81",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-04T20:34:00Z",
+        "raw_data": {
+          "amount": "14.04",
+          "currency": "SGD",
+          "fee": "0.23",
+          "merchant_ref": "REF-PSP-A-00083",
+          "net": "13.81",
+          "settled_at": "2026-05-04T20:34:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001082",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00084",
+        "type": "refund",
+        "amount": "208.62",
+        "currency": "USD",
+        "timestamp": "2026-05-06T09:56:00Z",
+        "customer_id": "CUST-4395",
+        "psp_reference": "REF-PSP-A-00084",
+        "original_payment_id": "REF-PSP-A-00006",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001083",
+        "merchant_reference": "REF-PSP-A-00084",
+        "type": "refund",
+        "gross_amount": "208.62",
+        "fee": "3.83",
+        "net_amount": "204.79",
+        "currency": "USD",
+        "status": "settled",
+        "settlement_date": "2026-05-07T11:56:00Z",
+        "raw_data": {
+          "amount": "208.62",
+          "currency": "USD",
+          "fee": "3.83",
+          "merchant_ref": "REF-PSP-A-00084",
+          "net": "204.79",
+          "settled_at": "2026-05-07T11:56:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001083",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00087",
+        "type": "refund",
+        "amount": "1997546.4",
+        "currency": "IDR",
+        "timestamp": "2026-05-06T09:28:00Z",
+        "customer_id": "CUST-2049",
+        "psp_reference": "REF-PSP-A-00087",
+        "original_payment_id": "REF-PSP-A-00037",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001086",
+        "merchant_reference": "REF-PSP-A-00087",
+        "type": "refund",
+        "gross_amount": "1997546.4",
+        "fee": "39556.74",
+        "net_amount": "1957989.66",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-07T21:28:00Z",
+        "raw_data": {
+          "amount": "1997546.40",
+          "currency": "IDR",
+          "fee": "39556.74",
+          "merchant_ref": "REF-PSP-A-00087",
+          "net": "1957989.66",
+          "settled_at": "2026-05-07T21:28:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001086",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00088",
+        "type": "refund",
+        "amount": "208.62",
+        "currency": "USD",
+        "timestamp": "2026-05-07T23:56:00Z",
+        "customer_id": "CUST-7047",
+        "psp_reference": "REF-PSP-A-00088",
+        "original_payment_id": "REF-PSP-A-00006",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001087",
+        "merchant_reference": "REF-PSP-A-00088",
+        "type": "refund",
+        "gross_amount": "208.62",
+        "fee": "5.12",
+        "net_amount": "203.5",
+        "currency": "USD",
+        "status": "settled",
+        "settlement_date": "2026-05-09T10:56:00Z",
+        "raw_data": {
+          "amount": "208.62",
+          "currency": "USD",
+          "fee": "5.12",
+          "merchant_ref": "REF-PSP-A-00088",
+          "net": "203.50",
+          "settled_at": "2026-05-09T10:56:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001087",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00089",
+        "type": "refund",
+        "amount": "381.04",
+        "currency": "SGD",
+        "timestamp": "2026-05-04T15:19:00Z",
+        "customer_id": "CUST-5877",
+        "psp_reference": "REF-PSP-A-00089",
+        "original_payment_id": "REF-PSP-A-00059",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001088",
+        "merchant_reference": "REF-PSP-A-00089",
+        "type": "refund",
+        "gross_amount": "381.04",
+        "fee": "6.84",
+        "net_amount": "374.2",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-05T21:19:00Z",
+        "raw_data": {
+          "amount": "381.04",
+          "currency": "SGD",
+          "fee": "6.84",
+          "merchant_ref": "REF-PSP-A-00089",
+          "net": "374.20",
+          "settled_at": "2026-05-05T21:19:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001088",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00091",
+        "type": "refund",
+        "amount": "4092534.09",
+        "currency": "IDR",
+        "timestamp": "2026-05-06T12:28:00Z",
+        "customer_id": "CUST-6695",
+        "psp_reference": "REF-PSP-A-00091",
+        "original_payment_id": "REF-PSP-A-00037",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001090",
+        "merchant_reference": "REF-PSP-A-00091",
+        "type": "refund",
+        "gross_amount": "4092534.09",
+        "fee": "76078.52",
+        "net_amount": "4016455.57",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-07T17:28:00Z",
+        "raw_data": {
+          "amount": "4092534.09",
+          "currency": "IDR",
+          "fee": "76078.52",
+          "merchant_ref": "REF-PSP-A-00091",
+          "net": "4016455.57",
+          "settled_at": "2026-05-07T17:28:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001090",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00093",
+        "type": "refund",
+        "amount": "208.62",
+        "currency": "USD",
+        "timestamp": "2026-05-06T16:56:00Z",
+        "customer_id": "CUST-5778",
+        "psp_reference": "REF-PSP-A-00093",
+        "original_payment_id": "REF-PSP-A-00006",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001092",
+        "merchant_reference": "REF-PSP-A-00093",
+        "type": "refund",
+        "gross_amount": "208.62",
+        "fee": "4.62",
+        "net_amount": "204",
+        "currency": "USD",
+        "status": "settled",
+        "settlement_date": "2026-05-08T13:56:00Z",
+        "raw_data": {
+          "amount": "208.62",
+          "currency": "USD",
+          "fee": "4.62",
+          "merchant_ref": "REF-PSP-A-00093",
+          "net": "204.00",
+          "settled_at": "2026-05-08T13:56:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001092",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00094",
+        "type": "refund",
+        "amount": "131.49",
+        "currency": "SGD",
+        "timestamp": "2026-05-03T08:00:00Z",
+        "customer_id": "CUST-2421",
+        "psp_reference": "REF-PSP-A-00094",
+        "original_payment_id": "REF-PSP-A-00076",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001093",
+        "merchant_reference": "REF-PSP-A-00094",
+        "type": "refund",
+        "gross_amount": "131.49",
+        "fee": "2.37",
+        "net_amount": "129.12",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-04T11:00:00Z",
+        "raw_data": {
+          "amount": "131.49",
+          "currency": "SGD",
+          "fee": "2.37",
+          "merchant_ref": "REF-PSP-A-00094",
+          "net": "129.12",
+          "settled_at": "2026-05-04T11:00:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001093",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00097",
+        "type": "refund",
+        "amount": "14.04",
+        "currency": "SGD",
+        "timestamp": "2026-05-04T14:34:00Z",
+        "customer_id": "CUST-4939",
+        "psp_reference": "REF-PSP-A-00097",
+        "original_payment_id": "REF-PSP-A-00083",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001096",
+        "merchant_reference": "REF-PSP-A-00097",
+        "type": "refund",
+        "gross_amount": "14.04",
+        "fee": "0.21",
+        "net_amount": "13.83",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-05T22:34:00Z",
+        "raw_data": {
+          "amount": "14.04",
+          "currency": "SGD",
+          "fee": "0.21",
+          "merchant_ref": "REF-PSP-A-00097",
+          "net": "13.83",
+          "settled_at": "2026-05-05T22:34:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001096",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00100",
+        "type": "refund",
+        "amount": "454.6",
+        "currency": "SGD",
+        "timestamp": "2026-05-05T20:20:00Z",
+        "customer_id": "CUST-9920",
+        "psp_reference": "REF-PSP-A-00100",
+        "original_payment_id": "REF-PSP-A-00027",
+        "status": "settled",
+        "psp_name": "PSP-A"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001099",
+        "merchant_reference": "REF-PSP-A-00100",
+        "type": "refund",
+        "gross_amount": "454.6",
+        "fee": "7.37",
+        "net_amount": "447.23",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-07T04:20:00Z",
+        "raw_data": {
+          "amount": "454.60",
+          "currency": "SGD",
+          "fee": "7.37",
+          "merchant_ref": "REF-PSP-A-00100",
+          "net": "447.23",
+          "settled_at": "2026-05-07T04:20:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001099",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00002",
+        "type": "payment",
+        "amount": "258.21",
+        "currency": "USD",
+        "timestamp": "2026-05-05T12:47:00Z",
+        "customer_id": "CUST-3644",
+        "psp_reference": "REF-PSP-B-00002",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002001",
+        "merchant_reference": "REF-PSP-B-00002",
+        "type": "payment",
+        "gross_amount": "258.21",
+        "fee": "5.1",
+        "net_amount": "253.11",
+        "currency": "USD",
+        "status": "settled",
+        "settlement_date": "2026-05-07T05:47:00Z",
+        "raw_data": {
+          "ccy": "USD",
+          "external_id": "REF-PSP-B-00002",
+          "payout_amount": "253.11",
+          "processed_date": "2026-05-07 05:47:00",
+          "processing_fee": "5.10",
+          "state": "completed",
+          "total_amount": "258.21",
+          "transaction_id": "PSPB-002001",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00004",
+        "type": "payment",
+        "amount": "1588.48",
+        "currency": "MYR",
+        "timestamp": "2026-05-06T10:52:00Z",
+        "customer_id": "CUST-4017",
+        "psp_reference": "REF-PSP-B-00004",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002003",
+        "merchant_reference": "REF-PSP-B-00004",
+        "type": "payment",
+        "gross_amount": "1588.48",
+        "fee": "32.33",
+        "net_amount": "1556.15",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-08T03:52:00Z",
+        "raw_data": {
+          "ccy": "MYR",
+          "external_id": "REF-PSP-B-00004",
+          "payout_amount": "1556.15",
+          "processed_date": "2026-05-08 03:52:00",
+          "processing_fee": "32.33",
+          "state": "completed",
+          "total_amount": "1588.48",
+          "transaction_id": "PSPB-002003",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00007",
+        "type": "payment",
+        "amount": "297.33",
+        "currency": "SGD",
+        "timestamp": "2026-05-07T04:55:00Z",
+        "customer_id": "CUST-7047",
+        "psp_reference": "REF-PSP-B-00007",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002006",
+        "merchant_reference": "REF-PSP-B-00007",
+        "type": "payment",
+        "gross_amount": "297.33",
+        "fee": "8.91",
+        "net_amount": "288.42",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-08T08:55:00Z",
+        "raw_data": {
+          "ccy": "SGD",
+          "external_id": "REF-PSP-B-00007",
+          "payout_amount": "288.42",
+          "processed_date": "2026-05-08 08:55:00",
+          "processing_fee": "8.91",
+          "state": "completed",
+          "total_amount": "297.33",
+          "transaction_id": "PSPB-002006",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00009",
+        "type": "payment",
+        "amount": "1754.83",
+        "currency": "MYR",
+        "timestamp": "2026-05-03T15:23:00Z",
+        "customer_id": "CUST-2867",
+        "psp_reference": "REF-PSP-B-00009",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002008",
+        "merchant_reference": "REF-PSP-B-00009",
+        "type": "payment",
+        "gross_amount": "1754.83",
+        "fee": "30.83",
+        "net_amount": "1724",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-05T07:23:00Z",
+        "raw_data": {
+          "ccy": "MYR",
+          "external_id": "REF-PSP-B-00009",
+          "payout_amount": "1724.00",
+          "processed_date": "2026-05-05 07:23:00",
+          "processing_fee": "30.83",
+          "state": "completed",
+          "total_amount": "1754.83",
+          "transaction_id": "PSPB-002008",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00010",
+        "type": "payment",
+        "amount": "1428.52",
+        "currency": "MYR",
+        "timestamp": "2026-05-02T23:26:00Z",
+        "customer_id": "CUST-0055",
+        "psp_reference": "REF-PSP-B-00010",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002009",
+        "merchant_reference": "REF-PSP-B-00010",
+        "type": "payment",
+        "gross_amount": "1428.52",
+        "fee": "26.38",
+        "net_amount": "1402.14",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-04T01:26:00Z",
+        "raw_data": {
+          "ccy": "MYR",
+          "external_id": "REF-PSP-B-00010",
+          "payout_amount": "1402.14",
+          "processed_date": "2026-05-04 01:26:00",
+          "processing_fee": "26.38",
+          "state": "completed",
+          "total_amount": "1428.52",
+          "transaction_id": "PSPB-002009",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00015",
+        "type": "payment",
+        "amount": "3724870.03",
+        "currency": "IDR",
+        "timestamp": "2026-05-03T09:43:00Z",
+        "customer_id": "CUST-5992",
+        "psp_reference": "REF-PSP-B-00015",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002014",
+        "merchant_reference": "REF-PSP-B-00015",
+        "type": "payment",
+        "gross_amount": "3724870.03",
+        "fee": "111619.98",
+        "net_amount": "3613250.05",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-05T03:43:00Z",
+        "raw_data": {
+          "ccy": "IDR",
+          "external_id": "REF-PSP-B-00015",
+          "payout_amount": "3613250.05",
+          "processed_date": "2026-05-05 03:43:00",
+          "processing_fee": "111619.98",
+          "state": "completed",
+          "total_amount": "3724870.03",
+          "transaction_id": "PSPB-002014",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00021",
+        "type": "payment",
+        "amount": "132.95",
+        "currency": "USD",
+        "timestamp": "2026-05-05T03:07:00Z",
+        "customer_id": "CUST-9162",
+        "psp_reference": "REF-PSP-B-00021",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002020",
+        "merchant_reference": "REF-PSP-B-00021",
+        "type": "payment",
+        "gross_amount": "132.95",
+        "fee": "3.27",
+        "net_amount": "129.68",
+        "currency": "USD",
+        "status": "settled",
+        "settlement_date": "2026-05-06T16:07:00Z",
+        "raw_data": {
+          "ccy": "USD",
+          "external_id": "REF-PSP-B-00021",
+          "payout_amount": "129.68",
+          "processed_date": "2026-05-06 16:07:00",
+          "processing_fee": "3.27",
+          "state": "completed",
+          "total_amount": "132.95",
+          "transaction_id": "PSPB-002020",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00023",
+        "type": "payment",
+        "amount": "1913663.78",
+        "currency": "IDR",
+        "timestamp": "2026-05-06T09:36:00Z",
+        "customer_id": "CUST-9598",
+        "psp_reference": "REF-PSP-B-00023",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002022",
+        "merchant_reference": "REF-PSP-B-00023",
+        "type": "payment",
+        "gross_amount": "1913663.78",
+        "fee": "40352.65",
+        "net_amount": "1873311.13",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-08T00:36:00Z",
+        "raw_data": {
+          "ccy": "IDR",
+          "external_id": "REF-PSP-B-00023",
+          "payout_amount": "1873311.13",
+          "processed_date": "2026-05-08 00:36:00",
+          "processing_fee": "40352.65",
+          "state": "completed",
+          "total_amount": "1913663.78",
+          "transaction_id": "PSPB-002022",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00024",
+        "type": "payment",
+        "amount": "1074.8",
+        "currency": "MYR",
+        "timestamp": "2026-05-03T14:33:00Z",
+        "customer_id": "CUST-0055",
+        "psp_reference": "REF-PSP-B-00024",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002023",
+        "merchant_reference": "REF-PSP-B-00024",
+        "type": "payment",
+        "gross_amount": "1074.8",
+        "fee": "20.72",
+        "net_amount": "1054.08",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-04T23:33:00Z",
+        "raw_data": {
+          "ccy": "MYR",
+          "external_id": "REF-PSP-B-00024",
+          "payout_amount": "1054.08",
+          "processed_date": "2026-05-04 23:33:00",
+          "processing_fee": "20.72",
+          "state": "completed",
+          "total_amount": "1074.80",
+          "transaction_id": "PSPB-002023",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00025",
+        "type": "payment",
+        "amount": "3983878.16",
+        "currency": "IDR",
+        "timestamp": "2026-05-04T03:28:00Z",
+        "customer_id": "CUST-4939",
+        "psp_reference": "REF-PSP-B-00025",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002024",
+        "merchant_reference": "REF-PSP-B-00025",
+        "type": "payment",
+        "gross_amount": "3983878.16",
+        "fee": "61629.06",
+        "net_amount": "3922249.1",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-05T03:28:00Z",
+        "raw_data": {
+          "ccy": "IDR",
+          "external_id": "REF-PSP-B-00025",
+          "payout_amount": "3922249.10",
+          "processed_date": "2026-05-05 03:28:00",
+          "processing_fee": "61629.06",
+          "state": "completed",
+          "total_amount": "3983878.16",
+          "transaction_id": "PSPB-002024",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00026",
+        "type": "payment",
+        "amount": "666794.91",
+        "currency": "IDR",
+        "timestamp": "2026-05-03T18:20:00Z",
+        "customer_id": "CUST-4395",
+        "psp_reference": "REF-PSP-B-00026",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002025",
+        "merchant_reference": "REF-PSP-B-00026",
+        "type": "payment",
+        "gross_amount": "666794.91",
+        "fee": "14438.34",
+        "net_amount": "652356.57",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-05T15:20:00Z",
+        "raw_data": {
+          "ccy": "IDR",
+          "external_id": "REF-PSP-B-00026",
+          "payout_amount": "652356.57",
+          "processed_date": "2026-05-05 15:20:00",
+          "processing_fee": "14438.34",
+          "state": "completed",
+          "total_amount": "666794.91",
+          "transaction_id": "PSPB-002025",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00029",
+        "type": "payment",
+        "amount": "166.45",
+        "currency": "SGD",
+        "timestamp": "2026-05-02T23:50:00Z",
+        "customer_id": "CUST-7047",
+        "psp_reference": "REF-PSP-B-00029",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002028",
+        "merchant_reference": "REF-PSP-B-00029",
+        "type": "payment",
+        "gross_amount": "166.45",
+        "fee": "3.16",
+        "net_amount": "163.29",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-04T18:50:00Z",
+        "raw_data": {
+          "ccy": "SGD",
+          "external_id": "REF-PSP-B-00029",
+          "payout_amount": "163.29",
+          "processed_date": "2026-05-04 18:50:00",
+          "processing_fee": "3.16",
+          "state": "completed",
+          "total_amount": "166.45",
+          "transaction_id": "PSPB-002028",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00038",
+        "type": "payment",
+        "amount": "99.75",
+        "currency": "USD",
+        "timestamp": "2026-05-05T04:29:00Z",
+        "customer_id": "CUST-0055",
+        "psp_reference": "REF-PSP-B-00038",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002037",
+        "merchant_reference": "REF-PSP-B-00038",
+        "type": "payment",
+        "gross_amount": "99.75",
+        "fee": "2.99",
+        "net_amount": "96.76",
+        "currency": "USD",
+        "status": "settled",
+        "settlement_date": "2026-05-06T20:29:00Z",
+        "raw_data": {
+          "ccy": "USD",
+          "external_id": "REF-PSP-B-00038",
+          "payout_amount": "96.76",
+          "processed_date": "2026-05-06 20:29:00",
+          "processing_fee": "2.99",
+          "state": "completed",
+          "total_amount": "99.75",
+          "transaction_id": "PSPB-002037",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00040",
+        "type": "payment",
+        "amount": "880212.77",
+        "currency": "IDR",
+        "timestamp": "2026-05-01T12:57:00Z",
+        "customer_id": "CUST-7047",
+        "psp_reference": "REF-PSP-B-00040",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002039",
+        "merchant_reference": "REF-PSP-B-00040",
+        "type": "payment",
+        "gross_amount": "880212.77",
+        "fee": "25249.66",
+        "net_amount": "854963.11",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-02T16:57:00Z",
+        "raw_data": {
+          "ccy": "IDR",
+          "external_id": "REF-PSP-B-00040",
+          "payout_amount": "854963.11",
+          "processed_date": "2026-05-02 16:57:00",
+          "processing_fee": "25249.66",
+          "state": "completed",
+          "total_amount": "880212.77",
+          "transaction_id": "PSPB-002039",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00044",
+        "type": "payment",
+        "amount": "141.3",
+        "currency": "SGD",
+        "timestamp": "2026-05-04T03:59:00Z",
+        "customer_id": "CUST-9920",
+        "psp_reference": "REF-PSP-B-00044",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002043",
+        "merchant_reference": "REF-PSP-B-00044",
+        "type": "payment",
+        "gross_amount": "141.3",
+        "fee": "2.79",
+        "net_amount": "138.51",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-05T12:59:00Z",
+        "raw_data": {
+          "ccy": "SGD",
+          "external_id": "REF-PSP-B-00044",
+          "payout_amount": "138.51",
+          "processed_date": "2026-05-05 12:59:00",
+          "processing_fee": "2.79",
+          "state": "completed",
+          "total_amount": "141.30",
+          "transaction_id": "PSPB-002043",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00045",
+        "type": "payment",
+        "amount": "140.47",
+        "currency": "SGD",
+        "timestamp": "2026-05-04T19:22:00Z",
+        "customer_id": "CUST-5262",
+        "psp_reference": "REF-PSP-B-00045",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002044",
+        "merchant_reference": "REF-PSP-B-00045",
+        "type": "payment",
+        "gross_amount": "140.47",
+        "fee": "2.16",
+        "net_amount": "138.31",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-06T09:22:00Z",
+        "raw_data": {
+          "ccy": "SGD",
+          "external_id": "REF-PSP-B-00045",
+          "payout_amount": "138.31",
+          "processed_date": "2026-05-06 09:22:00",
+          "processing_fee": "2.16",
+          "state": "completed",
+          "total_amount": "140.47",
+          "transaction_id": "PSPB-002044",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00047",
+        "type": "payment",
+        "amount": "1210.02",
+        "currency": "MYR",
+        "timestamp": "2026-05-05T21:49:00Z",
+        "customer_id": "CUST-4780",
+        "psp_reference": "REF-PSP-B-00047",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002046",
+        "merchant_reference": "REF-PSP-B-00047",
+        "type": "payment",
+        "gross_amount": "1210.02",
+        "fee": "23.64",
+        "net_amount": "1186.38",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-07T02:49:00Z",
+        "raw_data": {
+          "ccy": "MYR",
+          "external_id": "REF-PSP-B-00047",
+          "payout_amount": "1186.38",
+          "processed_date": "2026-05-07 02:49:00",
+          "processing_fee": "23.64",
+          "state": "completed",
+          "total_amount": "1210.02",
+          "transaction_id": "PSPB-002046",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00060",
+        "type": "payment",
+        "amount": "172.83",
+        "currency": "USD",
+        "timestamp": "2026-05-04T00:23:00Z",
+        "customer_id": "CUST-7047",
+        "psp_reference": "REF-PSP-B-00060",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002059",
+        "merchant_reference": "REF-PSP-B-00060",
+        "type": "payment",
+        "gross_amount": "172.83",
+        "fee": "4.83",
+        "net_amount": "168",
+        "currency": "USD",
+        "status": "settled",
+        "settlement_date": "2026-05-05T22:23:00Z",
+        "raw_data": {
+          "ccy": "USD",
+          "external_id": "REF-PSP-B-00060",
+          "payout_amount": "168.00",
+          "processed_date": "2026-05-05 22:23:00",
+          "processing_fee": "4.83",
+          "state": "completed",
+          "total_amount": "172.83",
+          "transaction_id": "PSPB-002059",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00061",
+        "type": "payment",
+        "amount": "643.82",
+        "currency": "MYR",
+        "timestamp": "2026-05-03T15:44:00Z",
+        "customer_id": "CUST-3999",
+        "psp_reference": "REF-PSP-B-00061",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002060",
+        "merchant_reference": "REF-PSP-B-00061",
+        "type": "payment",
+        "gross_amount": "643.82",
+        "fee": "17.16",
+        "net_amount": "626.66",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-04T20:44:00Z",
+        "raw_data": {
+          "ccy": "MYR",
+          "external_id": "REF-PSP-B-00061",
+          "payout_amount": "626.66",
+          "processed_date": "2026-05-04 20:44:00",
+          "processing_fee": "17.16",
+          "state": "completed",
+          "total_amount": "643.82",
+          "transaction_id": "PSPB-002060",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00062",
+        "type": "payment",
+        "amount": "632.39",
+        "currency": "MYR",
+        "timestamp": "2026-05-03T22:58:00Z",
+        "customer_id": "CUST-2049",
+        "psp_reference": "REF-PSP-B-00062",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002061",
+        "merchant_reference": "REF-PSP-B-00062",
+        "type": "payment",
+        "gross_amount": "632.39",
+        "fee": "16.32",
+        "net_amount": "616.07",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-05T15:58:00Z",
+        "raw_data": {
+          "ccy": "MYR",
+          "external_id": "REF-PSP-B-00062",
+          "payout_amount": "616.07",
+          "processed_date": "2026-05-05 15:58:00",
+          "processing_fee": "16.32",
+          "state": "completed",
+          "total_amount": "632.39",
+          "transaction_id": "PSPB-002061",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00066",
+        "type": "payment",
+        "amount": "1805.96",
+        "currency": "MYR",
+        "timestamp": "2026-05-05T01:31:00Z",
+        "customer_id": "CUST-2775",
+        "psp_reference": "REF-PSP-B-00066",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002065",
+        "merchant_reference": "REF-PSP-B-00066",
+        "type": "payment",
+        "gross_amount": "1805.96",
+        "fee": "46.95",
+        "net_amount": "1759.01",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-06T04:31:00Z",
+        "raw_data": {
+          "ccy": "MYR",
+          "external_id": "REF-PSP-B-00066",
+          "payout_amount": "1759.01",
+          "processed_date": "2026-05-06 04:31:00",
+          "processing_fee": "46.95",
+          "state": "completed",
+          "total_amount": "1805.96",
+          "transaction_id": "PSPB-002065",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00067",
+        "type": "payment",
+        "amount": "339.57",
+        "currency": "SGD",
+        "timestamp": "2026-05-04T07:38:00Z",
+        "customer_id": "CUST-9598",
+        "psp_reference": "REF-PSP-B-00067",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002066",
+        "merchant_reference": "REF-PSP-B-00067",
+        "type": "payment",
+        "gross_amount": "339.57",
+        "fee": "8.6",
+        "net_amount": "330.97",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-05T23:38:00Z",
+        "raw_data": {
+          "ccy": "SGD",
+          "external_id": "REF-PSP-B-00067",
+          "payout_amount": "330.97",
+          "processed_date": "2026-05-05 23:38:00",
+          "processing_fee": "8.60",
+          "state": "completed",
+          "total_amount": "339.57",
+          "transaction_id": "PSPB-002066",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00069",
+        "type": "payment",
+        "amount": "1639.91",
+        "currency": "MYR",
+        "timestamp": "2026-05-04T04:09:00Z",
+        "customer_id": "CUST-8831",
+        "psp_reference": "REF-PSP-B-00069",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002068",
+        "merchant_reference": "REF-PSP-B-00069",
+        "type": "payment",
+        "gross_amount": "1639.91",
+        "fee": "46.13",
+        "net_amount": "1593.78",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-05T20:09:00Z",
+        "raw_data": {
+          "ccy": "MYR",
+          "external_id": "REF-PSP-B-00069",
+          "payout_amount": "1593.78",
+          "processed_date": "2026-05-05 20:09:00",
+          "processing_fee": "46.13",
+          "state": "completed",
+          "total_amount": "1639.91",
+          "transaction_id": "PSPB-002068",
+          "txn_type": "payment"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00074",
+        "type": "refund",
+        "amount": "166.45",
+        "currency": "SGD",
+        "timestamp": "2026-05-03T16:50:00Z",
+        "customer_id": "CUST-3644",
+        "psp_reference": "REF-PSP-B-00074",
+        "original_payment_id": "REF-PSP-B-00029",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002073",
+        "merchant_reference": "REF-PSP-B-00074",
+        "type": "refund",
+        "gross_amount": "166.45",
+        "fee": "4.04",
+        "net_amount": "162.41",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-05T14:50:00Z",
+        "raw_data": {
+          "ccy": "SGD",
+          "external_id": "REF-PSP-B-00074",
+          "payout_amount": "162.41",
+          "processed_date": "2026-05-05 14:50:00",
+          "processing_fee": "4.04",
+          "state": "completed",
+          "total_amount": "166.45",
+          "transaction_id": "PSPB-002073",
+          "txn_type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00077",
+        "type": "refund",
+        "amount": "297.33",
+        "currency": "SGD",
+        "timestamp": "2026-05-08T11:55:00Z",
+        "customer_id": "CUST-7047",
+        "psp_reference": "REF-PSP-B-00077",
+        "original_payment_id": "REF-PSP-B-00007",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002076",
+        "merchant_reference": "REF-PSP-B-00077",
+        "type": "refund",
+        "gross_amount": "297.33",
+        "fee": "8.89",
+        "net_amount": "288.44",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-09T19:55:00Z",
+        "raw_data": {
+          "ccy": "SGD",
+          "external_id": "REF-PSP-B-00077",
+          "payout_amount": "288.44",
+          "processed_date": "2026-05-09 19:55:00",
+          "processing_fee": "8.89",
+          "state": "completed",
+          "total_amount": "297.33",
+          "transaction_id": "PSPB-002076",
+          "txn_type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00079",
+        "type": "refund",
+        "amount": "1825186.31",
+        "currency": "IDR",
+        "timestamp": "2026-05-04T03:43:00Z",
+        "customer_id": "CUST-1410",
+        "psp_reference": "REF-PSP-B-00079",
+        "original_payment_id": "REF-PSP-B-00015",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002078",
+        "merchant_reference": "REF-PSP-B-00079",
+        "type": "refund",
+        "gross_amount": "1825186.31",
+        "fee": "29415.23",
+        "net_amount": "1795771.08",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-05T10:43:00Z",
+        "raw_data": {
+          "ccy": "IDR",
+          "external_id": "REF-PSP-B-00079",
+          "payout_amount": "1795771.08",
+          "processed_date": "2026-05-05 10:43:00",
+          "processing_fee": "29415.23",
+          "state": "completed",
+          "total_amount": "1825186.31",
+          "transaction_id": "PSPB-002078",
+          "txn_type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00080",
+        "type": "refund",
+        "amount": "1210.02",
+        "currency": "MYR",
+        "timestamp": "2026-05-05T22:49:00Z",
+        "customer_id": "CUST-5262",
+        "psp_reference": "REF-PSP-B-00080",
+        "original_payment_id": "REF-PSP-B-00047",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002079",
+        "merchant_reference": "REF-PSP-B-00080",
+        "type": "refund",
+        "gross_amount": "1210.02",
+        "fee": "23.8",
+        "net_amount": "1186.22",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-07T11:49:00Z",
+        "raw_data": {
+          "ccy": "MYR",
+          "external_id": "REF-PSP-B-00080",
+          "payout_amount": "1186.22",
+          "processed_date": "2026-05-07 11:49:00",
+          "processing_fee": "23.80",
+          "state": "completed",
+          "total_amount": "1210.02",
+          "transaction_id": "PSPB-002079",
+          "txn_type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00085",
+        "type": "refund",
+        "amount": "473.8",
+        "currency": "MYR",
+        "timestamp": "2026-05-05T01:23:00Z",
+        "customer_id": "CUST-5877",
+        "psp_reference": "REF-PSP-B-00085",
+        "original_payment_id": "REF-PSP-B-00009",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002084",
+        "merchant_reference": "REF-PSP-B-00085",
+        "type": "refund",
+        "gross_amount": "473.8",
+        "fee": "13.17",
+        "net_amount": "460.63",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-06T07:23:00Z",
+        "raw_data": {
+          "ccy": "MYR",
+          "external_id": "REF-PSP-B-00085",
+          "payout_amount": "460.63",
+          "processed_date": "2026-05-06 07:23:00",
+          "processing_fee": "13.17",
+          "state": "completed",
+          "total_amount": "473.80",
+          "transaction_id": "PSPB-002084",
+          "txn_type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "discrepancy",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00086",
+        "type": "refund",
+        "amount": "1639.91",
+        "currency": "MYR",
+        "timestamp": "2026-05-04T23:09:00Z",
+        "customer_id": "CUST-6695",
+        "psp_reference": "REF-PSP-B-00086",
+        "original_payment_id": "REF-PSP-B-00069",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002085",
+        "merchant_reference": "REF-PSP-B-00086",
+        "type": "refund",
+        "gross_amount": "1689.91",
+        "fee": "33.75",
+        "net_amount": "1656.16",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-06T13:09:00Z",
+        "raw_data": {
+          "ccy": "MYR",
+          "external_id": "REF-PSP-B-00086",
+          "payout_amount": "1656.16",
+          "processed_date": "2026-05-06 13:09:00",
+          "processing_fee": "33.75",
+          "state": "completed",
+          "total_amount": "1689.91",
+          "transaction_id": "PSPB-002085",
+          "txn_type": "refund"
+        }
+      },
+      "differences": [
+        {
+          "field": "amount",
+          "internal_value": "1639.91",
+          "psp_value": "1689.91",
+          "notes": "difference: 50 (3.05%)"
+        }
+      ],
+      "amount_difference": "50",
+      "recommended_action": "Compare fee structure with PSP; reconcile manually if within acceptable variance"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00090",
+        "type": "refund",
+        "amount": "2868149.92",
+        "currency": "IDR",
+        "timestamp": "2026-05-04T07:43:00Z",
+        "customer_id": "CUST-0357",
+        "psp_reference": "REF-PSP-B-00090",
+        "original_payment_id": "REF-PSP-B-00015",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002089",
+        "merchant_reference": "REF-PSP-B-00090",
+        "type": "refund",
+        "gross_amount": "2868149.92",
+        "fee": "67361.1",
+        "net_amount": "2800788.82",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-05T10:43:00Z",
+        "raw_data": {
+          "ccy": "IDR",
+          "external_id": "REF-PSP-B-00090",
+          "payout_amount": "2800788.82",
+          "processed_date": "2026-05-05 10:43:00",
+          "processing_fee": "67361.10",
+          "state": "completed",
+          "total_amount": "2868149.92",
+          "transaction_id": "PSPB-002089",
+          "txn_type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00092",
+        "type": "refund",
+        "amount": "1825186.31",
+        "currency": "IDR",
+        "timestamp": "2026-05-05T02:43:00Z",
+        "customer_id": "CUST-5877",
+        "psp_reference": "REF-PSP-B-00092",
+        "original_payment_id": "REF-PSP-B-00079",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002091",
+        "merchant_reference": "REF-PSP-B-00092",
+        "type": "refund",
+        "gross_amount": "1825186.31",
+        "fee": "46226.68",
+        "net_amount": "1778959.63",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-06T23:43:00Z",
+        "raw_data": {
+          "ccy": "IDR",
+          "external_id": "REF-PSP-B-00092",
+          "payout_amount": "1778959.63",
+          "processed_date": "2026-05-06 23:43:00",
+          "processing_fee": "46226.68",
+          "state": "completed",
+          "total_amount": "1825186.31",
+          "transaction_id": "PSPB-002091",
+          "txn_type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00095",
+        "type": "refund",
+        "amount": "339.57",
+        "currency": "SGD",
+        "timestamp": "2026-05-06T06:38:00Z",
+        "customer_id": "CUST-4780",
+        "psp_reference": "REF-PSP-B-00095",
+        "original_payment_id": "REF-PSP-B-00067",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002094",
+        "merchant_reference": "REF-PSP-B-00095",
+        "type": "refund",
+        "gross_amount": "339.57",
+        "fee": "5.94",
+        "net_amount": "333.63",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-07T07:38:00Z",
+        "raw_data": {
+          "ccy": "SGD",
+          "external_id": "REF-PSP-B-00095",
+          "payout_amount": "333.63",
+          "processed_date": "2026-05-07 07:38:00",
+          "processing_fee": "5.94",
+          "state": "completed",
+          "total_amount": "339.57",
+          "transaction_id": "PSPB-002094",
+          "txn_type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "RFD-00098",
+        "type": "refund",
+        "amount": "166.45",
+        "currency": "SGD",
+        "timestamp": "2026-05-05T05:50:00Z",
+        "customer_id": "CUST-5262",
+        "psp_reference": "REF-PSP-B-00098",
+        "original_payment_id": "REF-PSP-B-00074",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-002097",
+        "merchant_reference": "REF-PSP-B-00098",
+        "type": "refund",
+        "gross_amount": "166.45",
+        "fee": "4.22",
+        "net_amount": "162.23",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-06T20:50:00Z",
+        "raw_data": {
+          "ccy": "SGD",
+          "external_id": "REF-PSP-B-00098",
+          "payout_amount": "162.23",
+          "processed_date": "2026-05-06 20:50:00",
+          "processing_fee": "4.22",
+          "state": "completed",
+          "total_amount": "166.45",
+          "transaction_id": "PSPB-002097",
+          "txn_type": "refund"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00001",
+        "type": "payment",
+        "amount": "366.42",
+        "currency": "SGD",
+        "timestamp": "2026-05-05T19:30:00Z",
+        "customer_id": "CUST-4017",
+        "psp_reference": "REF-PSP-C-00001",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-C"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-C",
+        "psp_transaction_id": "PSPC/003000",
+        "merchant_reference": "REF-PSP-C-00001",
+        "type": "payment",
+        "gross_amount": "366.42",
+        "fee": "8.58",
+        "net_amount": "357.84",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-07T14:30:00Z",
+        "raw_data": {
+          "Amount": "366.42",
+          "Curr": "SGD",
+          "MerchRef": "REF-PSP-C-00001",
+          "ServiceFee": "8.58",
+          "SettleDate": "07/05/2026 14:30:00",
+          "SettledAmount": "357.84",
+          "TransStatus": "processed",
+          "TransType": "payment",
+          "TransactionRef": "PSPC/003000"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00012",
+        "type": "payment",
+        "amount": "476.99",
+        "currency": "SGD",
+        "timestamp": "2026-05-02T08:42:00Z",
+        "customer_id": "CUST-5778",
+        "psp_reference": "REF-PSP-C-00012",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-C"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-C",
+        "psp_transaction_id": "PSPC/003011",
+        "merchant_reference": "REF-PSP-C-00012",
+        "type": "payment",
+        "gross_amount": "476.99",
+        "fee": "8.24",
+        "net_amount": "468.75",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-03T20:42:00Z",
+        "raw_data": {
+          "Amount": "476.99",
+          "Curr": "SGD",
+          "MerchRef": "REF-PSP-C-00012",
+          "ServiceFee": "8.24",
+          "SettleDate": "03/05/2026 20:42:00",
+          "SettledAmount": "468.75",
+          "TransStatus": "processed",
+          "TransType": "payment",
+          "TransactionRef": "PSPC/003011"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00016",
+        "type": "payment",
+        "amount": "60.15",
+        "currency": "SGD",
+        "timestamp": "2026-05-01T06:48:00Z",
+        "customer_id": "CUST-2867",
+        "psp_reference": "REF-PSP-C-00016",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-C"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-C",
+        "psp_transaction_id": "PSPC/003015",
+        "merchant_reference": "REF-PSP-C-00016",
+        "type": "payment",
+        "gross_amount": "60.15",
+        "fee": "1.21",
+        "net_amount": "58.94",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-03T03:48:00Z",
+        "raw_data": {
+          "Amount": "60.15",
+          "Curr": "SGD",
+          "MerchRef": "REF-PSP-C-00016",
+          "ServiceFee": "1.21",
+          "SettleDate": "03/05/2026 03:48:00",
+          "SettledAmount": "58.94",
+          "TransStatus": "processed",
+          "TransType": "payment",
+          "TransactionRef": "PSPC/003015"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00030",
+        "type": "payment",
+        "amount": "4709720.76",
+        "currency": "IDR",
+        "timestamp": "2026-05-05T09:40:00Z",
+        "customer_id": "CUST-3999",
+        "psp_reference": "REF-PSP-C-00030",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-C"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-C",
+        "psp_transaction_id": "PSPC/003029",
+        "merchant_reference": "REF-PSP-C-00030",
+        "type": "payment",
+        "gross_amount": "4709720.76",
+        "fee": "94616.17",
+        "net_amount": "4615104.59",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-06T19:40:00Z",
+        "raw_data": {
+          "Amount": "4709720.76",
+          "Curr": "IDR",
+          "MerchRef": "REF-PSP-C-00030",
+          "ServiceFee": "94616.17",
+          "SettleDate": "06/05/2026 19:40:00",
+          "SettledAmount": "4615104.59",
+          "TransStatus": "processed",
+          "TransType": "payment",
+          "TransactionRef": "PSPC/003029"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "matched",
+      "confidence": "high",
+      "internal_transaction": {
+        "internal_id": "ORD-00036",
+        "type": "payment",
+        "amount": "673.65",
+        "currency": "MYR",
+        "timestamp": "2026-05-07T14:37:00Z",
+        "customer_id": "CUST-4017",
+        "psp_reference": "REF-PSP-C-00036",
+        "original_payment_id": "",
+        "status": "settled",
+        "psp_name": "PSP-C"
+      },
+      "psp_entry": {
+        "psp_name": "PSP-C",
+        "psp_transaction_id": "PSPC/003035",
+        "merchant_reference": "REF-PSP-C-00036",
+        "type": "payment",
+        "gross_amount": "673.65",
+        "fee": "13.38",
+        "net_amount": "660.27",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-09T12:37:00Z",
+        "raw_data": {
+          "Amount": "673.65",
+          "Curr": "MYR",
+          "MerchRef": "REF-PSP-C-00036",
+          "ServiceFee": "13.38",
+          "SettleDate": "09/05/2026 12:37:00",
+          "SettledAmount": "660.27",
+          "TransStatus": "processed",
+          "TransType": "payment",
+          "TransactionRef": "PSPC/003035"
+        }
+      },
+      "amount_difference": "0"
+    },
+    {
+      "match_status": "missing_internal",
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001075",
+        "merchant_reference": "REF-PSP-A-00076",
+        "type": "refund",
+        "gross_amount": "131.49",
+        "fee": "3.32",
+        "net_amount": "128.17",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-04T13:00:00Z",
+        "raw_data": {
+          "amount": "131.49",
+          "currency": "SGD",
+          "fee": "3.32",
+          "merchant_ref": "REF-PSP-A-00076",
+          "net": "128.17",
+          "settled_at": "2026-05-04T13:00:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001075",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0",
+      "notes": "ghost: PSP record with no matching internal transaction",
+      "recommended_action": "Verify with PSP or raise chargeback if fraudulent"
+    },
+    {
+      "match_status": "missing_internal",
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_GHOST_001",
+        "merchant_reference": "GHOST-REF-001",
+        "type": "refund",
+        "gross_amount": "89.99",
+        "fee": "1.8",
+        "net_amount": "88.19",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-04T02:00:00Z",
+        "raw_data": {
+          "amount": "89.99",
+          "currency": "SGD",
+          "fee": "1.80",
+          "merchant_ref": "GHOST-REF-001",
+          "net": "88.19",
+          "settled_at": "2026-05-04T02:00:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_GHOST_001",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0",
+      "notes": "ghost: PSP record with no matching internal transaction",
+      "recommended_action": "Verify with PSP or raise chargeback if fraudulent"
+    },
+    {
+      "match_status": "missing_internal",
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_GHOST_002",
+        "merchant_reference": "GHOST-REF-002",
+        "type": "refund",
+        "gross_amount": "245.5",
+        "fee": "4.91",
+        "net_amount": "240.59",
+        "currency": "MYR",
+        "status": "settled",
+        "settlement_date": "2026-05-05T04:00:00Z",
+        "raw_data": {
+          "amount": "245.50",
+          "currency": "MYR",
+          "fee": "4.91",
+          "merchant_ref": "GHOST-REF-002",
+          "net": "240.59",
+          "settled_at": "2026-05-05T04:00:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_GHOST_002",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0",
+      "notes": "ghost: PSP record with no matching internal transaction",
+      "recommended_action": "Verify with PSP or raise chargeback if fraudulent"
+    },
+    {
+      "match_status": "missing_internal",
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-GHOST-003",
+        "merchant_reference": "GHOST-REF-003",
+        "type": "refund",
+        "gross_amount": "150",
+        "fee": "3",
+        "net_amount": "147",
+        "currency": "USD",
+        "status": "settled",
+        "settlement_date": "2026-05-04T15:00:00Z",
+        "raw_data": {
+          "ccy": "USD",
+          "external_id": "GHOST-REF-003",
+          "payout_amount": "147.00",
+          "processed_date": "2026-05-04 15:00:00",
+          "processing_fee": "3.00",
+          "state": "completed",
+          "total_amount": "150.00",
+          "transaction_id": "PSPB-GHOST-003",
+          "txn_type": "refund"
+        }
+      },
+      "amount_difference": "0",
+      "notes": "ghost: PSP record with no matching internal transaction",
+      "recommended_action": "Verify with PSP or raise chargeback if fraudulent"
+    },
+    {
+      "match_status": "missing_internal",
+      "psp_entry": {
+        "psp_name": "PSP-B",
+        "psp_transaction_id": "PSPB-GHOST-004",
+        "merchant_reference": "GHOST-REF-004",
+        "type": "refund",
+        "gross_amount": "1500000",
+        "fee": "30000",
+        "net_amount": "1470000",
+        "currency": "IDR",
+        "status": "settled",
+        "settlement_date": "2026-05-04T18:00:00Z",
+        "raw_data": {
+          "ccy": "IDR",
+          "external_id": "GHOST-REF-004",
+          "payout_amount": "1470000.00",
+          "processed_date": "2026-05-04 18:00:00",
+          "processing_fee": "30000.00",
+          "state": "completed",
+          "total_amount": "1500000",
+          "transaction_id": "PSPB-GHOST-004",
+          "txn_type": "refund"
+        }
+      },
+      "amount_difference": "0",
+      "notes": "ghost: PSP record with no matching internal transaction",
+      "recommended_action": "Verify with PSP or raise chargeback if fraudulent"
+    },
+    {
+      "match_status": "missing_psp",
+      "internal_transaction": {
+        "internal_id": "RFD-00096",
+        "type": "refund",
+        "amount": "331.66",
+        "currency": "MYR",
+        "timestamp": "2026-05-05T13:23:00Z",
+        "customer_id": "CUST-8711",
+        "psp_reference": "REF-PSP-B-00096",
+        "original_payment_id": "REF-PSP-B-00085",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "amount_difference": "0",
+      "notes": "orphaned: internal record with no matching PSP settlement",
+      "recommended_action": "Check PSP portal for settlement status; may be pending or failed"
+    },
+    {
+      "match_status": "missing_psp",
+      "internal_transaction": {
+        "internal_id": "RFD-00099",
+        "type": "refund",
+        "amount": "339.57",
+        "currency": "SGD",
+        "timestamp": "2026-05-08T06:38:00Z",
+        "customer_id": "CUST-8831",
+        "psp_reference": "REF-PSP-B-00099",
+        "original_payment_id": "REF-PSP-B-00095",
+        "status": "settled",
+        "psp_name": "PSP-B"
+      },
+      "amount_difference": "0",
+      "notes": "orphaned: internal record with no matching PSP settlement",
+      "recommended_action": "Check PSP portal for settlement status; may be pending or failed"
+    },
+    {
+      "match_status": "duplicate",
+      "psp_entry": {
+        "psp_name": "PSP-A",
+        "psp_transaction_id": "PSPA_TXN_001075",
+        "merchant_reference": "REF-PSP-A-00076",
+        "type": "refund",
+        "gross_amount": "131.49",
+        "fee": "3.32",
+        "net_amount": "128.17",
+        "currency": "SGD",
+        "status": "settled",
+        "settlement_date": "2026-05-04T13:00:00Z",
+        "raw_data": {
+          "amount": "131.49",
+          "currency": "SGD",
+          "fee": "3.32",
+          "merchant_ref": "REF-PSP-A-00076",
+          "net": "128.17",
+          "settled_at": "2026-05-04T13:00:00Z",
+          "status": "settled",
+          "txn_id": "PSPA_TXN_001075",
+          "type": "refund"
+        }
+      },
+      "amount_difference": "0",
+      "notes": "duplicate PSP transaction ID in settlement report",
+      "recommended_action": "Verify with PSP if this is a genuine duplicate charge requiring reversal"
+    }
+  ]
+}
